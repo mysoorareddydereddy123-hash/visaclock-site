@@ -2,9 +2,30 @@
   "updated": "2026-11-28",
   "posts": [
     {
-      "id": "2026-11-28-h4-ead-auto-extension-ended",
+      "id": "2026-11-28-i515a-30-days",
       "date": "2026-11-28",
       "order": 0,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Landed with an expired I-20 travel signature? The I-515A gives you 30 days",
+      "summary": "CBP can admit an F-1 student missing a required document on Form I-515A. You have 30 days from entry to email SEVP the listed documents (signed I-20, I-94, SEVIS fee receipt); miss it and your SEVIS record can be terminated.",
+      "links": [
+        {
+          "label": "Study in the States: understanding Form I-515A",
+          "url": "https://studyinthestates.dhs.gov/2025/08/sevp-form-series-understanding-the-form-i-515a-and-what-to-do-if-you-receive-one"
+        },
+        {
+          "label": "SEVP Broadcast 2409-06: email-only submissions",
+          "url": "https://ice.gov/doclib/sevis/pdf/bcm2409-06.pdf"
+        }
+      ],
+      "image": "img/travel.jpg",
+      "instagram": "https://www.instagram.com/reel/DgTW7KCz0R_/"
+    },
+    {
+      "id": "2026-11-28-h4-ead-auto-extension-ended",
+      "date": "2026-11-28",
+      "order": 1,
       "category": "tips",
       "tag": "Video",
       "title": "Filed your H-4 EAD renewal on time? You can still have to stop working",
@@ -29,7 +50,7 @@
     {
       "id": "2026-11-28-opt-unpaid-work-90-day-clock",
       "date": "2026-11-28",
-      "order": 1,
+      "order": 2,
       "category": "tips",
       "tag": "Video",
       "title": "Day 84 of 90 on OPT: when unpaid work stops the unemployment clock",
