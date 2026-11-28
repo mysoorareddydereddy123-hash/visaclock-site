@@ -2,6 +2,31 @@
   "updated": "2026-11-28",
   "posts": [
     {
+      "id": "2026-11-28-h4-ead-auto-extension-ended",
+      "date": "2026-11-28",
+      "order": 0,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Filed your H-4 EAD renewal on time? You can still have to stop working",
+      "summary": "EAD renewals filed on or after Oct 30, 2025, including H-4 EADs, no longer get the automatic extension of up to 540 days; DHS made this final on Oct 14, 2026. Work authorization ends on the card's printed date, so file on day one of the 180-day renewal window.",
+      "links": [
+        {
+          "label": "Reddy Neumann Brown: DHS finalizes end of automatic EAD extensions",
+          "url": "https://www.rnlawgroup.com/dhs-finalizes-end-of-automatic-ead-extensions-who-is-affected-and-whats-next/"
+        },
+        {
+          "label": "EY: USCIS ends automatic extension for timely-filed EAD renewals",
+          "url": "https://www.ey.com/en_gl/technical/tax-alerts/uscis-ends-automatic-extension-of-work-authorization-based-on-timely-filed-ead-renewals"
+        },
+        {
+          "label": "Manifest Law: H-4 EAD processing time",
+          "url": "https://manifestlaw.com/blog/h4-ead-processing-time"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DgS78QWh4TI/"
+    },
+    {
       "id": "2026-11-28-opt-unpaid-work-90-day-clock",
       "date": "2026-11-28",
       "order": 1,
