@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "posts": [
+  {
+   "id": "2026-11-29-f1-to-h1b-nre-fbar",
+   "date": "2026-11-29",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "F-1 to H-1B? Your NRE account just changed",
+   "summary": "On H-1B you usually become a US tax resident, so NRE and NRO interest goes on your US return, and an FBAR is due if your foreign accounts together topped $10,000 at any point in the year.",
+   "links": [
+    {
+     "label": "IRS: FBAR",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+    },
+    {
+     "label": "IRS: Substantial presence test",
+     "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgVE7FRvI6L/"
+  },
   {
    "id": "2026-11-28-perm-freeze-8-companies",
    "date": "2026-11-28",
