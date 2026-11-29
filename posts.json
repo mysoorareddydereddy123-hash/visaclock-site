@@ -2,9 +2,30 @@
  "updated": "2026-11-29",
  "posts": [
   {
-   "id": "2026-11-29-f1-to-h1b-nre-fbar",
+   "id": "2026-11-29-h1b-buyout-60-days",
    "date": "2026-11-29",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Microsoft buyout on H-1B? Your 60-day clock still runs",
+   "summary": "Taking a voluntary exit offer on H-1B starts the same grace period as a layoff: up to 60 days or until your I-94 ends, whichever comes first, once per approval.",
+   "links": [
+    {
+     "label": "GeekWire: Microsoft's voluntary exit offer",
+     "url": "https://www.geekwire.com/2026/10/microsoft-makes-new-voluntary-exit-offer-to-more-than-a-quarter-of-its-workforce-including-some-execs/"
+    },
+    {
+     "label": "Greenberg Traurig: USCIS on when the 60 days start",
+     "url": "https://www.gtlaw-insidebusinessimmigration.com/featured/uscis-clarifies-start-date-for-maximum-60-day-grace-period-following-termination-of-employment/"
+    }
+   ],
+   "image": "img/grace.jpg",
+   "instagram": "https://www.instagram.com/reel/DgVhoZYK9a4/"
+  },
+  {
+   "id": "2026-11-29-f1-to-h1b-nre-fbar",
+   "date": "2026-11-29",
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "F-1 to H-1B? Your NRE account just changed",
