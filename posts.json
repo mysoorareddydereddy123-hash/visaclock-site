@@ -2,9 +2,34 @@
  "updated": "2026-11-30",
  "posts": [
   {
-   "id": "2026-11-30-h1b-transfer-travel",
+   "id": "2026-11-30-stem-opt-two-gigs",
    "date": "2026-11-30",
    "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Two part-time jobs don't stop the STEM OPT unemployment clock",
+   "summary": "On STEM OPT, each job must be paid, in your field, at least 20 hours a week and at an E-Verify employer; hours from two jobs can't be combined. You get 150 unemployment days across all of OPT, and a new employer needs a new Form I-983 within 10 days.",
+   "links": [
+    {
+     "label": "Harvard International Office: STEM OPT employment types",
+     "url": "https://www.hio.harvard.edu/node/50457"
+    },
+    {
+     "label": "Stevens ISSS: STEM OPT FAQs",
+     "url": "https://stevens.edu/stem-opt-faqs"
+    },
+    {
+     "label": "William & Mary: STEM OPT unemployment rule",
+     "url": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/optstemextension/stem-opt-unemployment-rule"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgYFzKJxSYk/"
+  },
+  {
+   "id": "2026-11-30-h1b-transfer-travel",
+   "date": "2026-11-30",
+   "order": 1,
    "category": "tips",
    "tag": "Video",
    "title": "New H-1B job? Flying home during a pending transfer can strand you",
