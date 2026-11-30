@@ -2,9 +2,34 @@
  "updated": "2026-11-29",
  "posts": [
   {
+   "id": "2026-11-29-h1b-weighted-lottery-offers",
+   "date": "2026-11-29",
+   "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Two offers: the lower salary had better H-1B lottery odds",
+   "summary": "Since Feb 27, 2026, the H-1B lottery gives 1 to 4 entries by wage level, and the level compares your salary with local wages for that job and city. Ask HR which level they'll register before you sign.",
+   "links": [
+    {
+     "label": "Federal Register: DHS weighted selection final rule",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/html/2025-23853.htm"
+    },
+    {
+     "label": "Greenberg Traurig: wage-weighted cap selection rule",
+     "url": "https://www.gtlaw.com/ar/insights/2026/2/uscis-finalizes-wage-weighted-h-1b-cap-selection-rule-effective-feb-27-2026"
+    },
+    {
+     "label": "Ogletree: USCIS completes FY 2027 H-1B lottery",
+     "url": "https://ogletree.com/insights-resources/blog-posts/uscis-completes-fiscal-year-2027-h-1b-lottery/"
+    }
+   ],
+   "image": "img/hiring.jpg",
+   "instagram": "https://www.instagram.com/reel/DgWQ2zzB6cW/"
+  },
+  {
    "id": "2026-11-29-h1b-buyout-60-days",
    "date": "2026-11-29",
-   "order": 1,
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "Microsoft buyout on H-1B? Your 60-day clock still runs",
@@ -25,7 +50,7 @@
   {
    "id": "2026-11-29-f1-to-h1b-nre-fbar",
    "date": "2026-11-29",
-   "order": 2,
+   "order": 3,
    "category": "tips",
    "tag": "Video",
    "title": "F-1 to H-1B? Your NRE account just changed",
