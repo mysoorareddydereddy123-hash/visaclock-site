@@ -2,9 +2,35 @@
  "updated": "2026-11-30",
  "posts": [
   {
-   "id": "2026-11-30-stem-opt-two-gigs",
+   "id": "2026-11-30-i131-new-edition",
    "date": "2026-11-30",
    "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "title": "New Form I-131 edition required from Dec 21: old editions get rejected",
+   "summary": "USCIS will only accept the 04/22/26 edition of Form I-131 (advance parole, reentry permits) for filings postmarked or submitted on or after Dec 21, 2026. Check the edition date at the bottom of every page.",
+   "links": [
+    {
+     "label": "VisaPro: New I-131 edition required Dec 21",
+     "url": "https://www.visapro.com/2026/new-form-i131-edition/"
+    },
+    {
+     "label": "Newsweek: Two green card application changes in December",
+     "url": "https://newsweek.com/green-card-update-two-major-application-changes-coming-in-december-12774188"
+    },
+    {
+     "label": "USCIS Form I-131",
+     "url": "https://www.uscis.gov/i-131"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DgYgko9ve_o/",
+   "expires": "2026-12-21"
+  },
+  {
+   "id": "2026-11-30-stem-opt-two-gigs",
+   "date": "2026-11-30",
+   "order": 1,
    "category": "tips",
    "tag": "Video",
    "title": "Two part-time jobs don't stop the STEM OPT unemployment clock",
@@ -29,7 +55,7 @@
   {
    "id": "2026-11-30-h1b-transfer-travel",
    "date": "2026-11-30",
-   "order": 1,
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "New H-1B job? Flying home during a pending transfer can strand you",
