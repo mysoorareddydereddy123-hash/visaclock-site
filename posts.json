@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "posts": [
+  {
+   "id": "2026-11-30-h1b-transfer-travel",
+   "date": "2026-11-30",
+   "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "title": "New H-1B job? Flying home during a pending transfer can strand you",
+   "summary": "A transfer receipt lets you start the new job, but re-entry usually needs a still-valid old approval or the new I-797 approval. With the new approval, an unexpired visa stamp naming your old employer can still be used.",
+   "links": [
+    {
+     "label": "Temple ISSS: travel under H-1B portability",
+     "url": "https://global.temple.edu/travel-under-h-1b-portability-provisions"
+    },
+    {
+     "label": "U-M International Center: travel while an H-1B petition is pending",
+     "url": "https://internationalcenter.umich.edu/node/300"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DgXqp5XBhfv/"
+  },
   {
    "id": "2026-11-29-h1b-weighted-lottery-offers",
    "date": "2026-11-29",
