@@ -2,9 +2,35 @@
  "updated": "2026-11-30",
  "posts": [
   {
-   "id": "2026-11-30-i131-new-edition",
+   "id": "2026-11-30-shutdown-lca",
    "date": "2026-11-30",
    "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "title": "A shutdown after Dec 11 could stall new H-1B filings, even though USCIS stays open",
+   "summary": "Federal funding runs through Dec 11. In the 2025 shutdown, USCIS kept working but the Labor Department stopped certifying LCAs, which every new H-1B, transfer and extension needs. If your filing is coming, ask HR about filing the LCA now.",
+   "links": [
+    {
+     "label": "NerdWallet: Lame-duck Congress faces another shutdown deadline",
+     "url": "https://www.nerdwallet.com/finance/news/government-shutdown-news"
+    },
+    {
+     "label": "Morgan Lewis: Shutdown impact on immigration (2025)",
+     "url": "https://www.morganlewis.com/pubs/2025/10/impact-of-us-government-shutdown-on-immigration-and-consular-operations"
+    },
+    {
+     "label": "Fragomen: DOL resumed labor certification processing (2025)",
+     "url": "https://www.fragomen.com/insights/united-states-dol-resumes-processing-labor-certifications-and-lcas-despite-ongoing-federal-shutdown.html"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgY2cqmBJHt/",
+   "expires": "2026-12-12"
+  },
+  {
+   "id": "2026-11-30-i131-new-edition",
+   "date": "2026-11-30",
+   "order": 1,
    "category": "tips",
    "tag": "Video",
    "title": "New Form I-131 edition required from Dec 21: old editions get rejected",
@@ -30,7 +56,7 @@
   {
    "id": "2026-11-30-stem-opt-two-gigs",
    "date": "2026-11-30",
-   "order": 1,
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "Two part-time jobs don't stop the STEM OPT unemployment clock",
@@ -55,7 +81,7 @@
   {
    "id": "2026-11-30-h1b-transfer-travel",
    "date": "2026-11-30",
-   "order": 2,
+   "order": 3,
    "category": "tips",
    "tag": "Video",
    "title": "New H-1B job? Flying home during a pending transfer can strand you",
