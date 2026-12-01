@@ -2,6 +2,27 @@
   "updated": "2026-12-01",
   "posts": [
     {
+      "id": "2026-12-01-opt-fica-refund",
+      "date": "2026-12-01",
+      "order": 3,
+      "category": "tips",
+      "tag": "Video",
+      "title": "On F-1 OPT? Social Security and Medicare may be withheld by mistake",
+      "summary": "F-1 students who are tax nonresidents (usually the first 5 calendar years) are exempt from FICA on OPT and CPT pay. Ask payroll for a refund first; if not, file IRS Form 843 with Form 8316.",
+      "links": [
+        {
+          "label": "IRS: Foreign student liability for Social Security and Medicare taxes",
+          "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes"
+        },
+        {
+          "label": "Yale OISS: Social Security and Medicare tax refund",
+          "url": "https://oiss.yale.edu/node/382"
+        }
+      ],
+      "image": "img/opt.jpg",
+      "instagram": "https://www.instagram.com/reel/DgbGCI4hZXb/"
+    },
+    {
       "id": "2026-12-01-h1b-deference-proposal",
       "date": "2026-12-01",
       "order": 2,
