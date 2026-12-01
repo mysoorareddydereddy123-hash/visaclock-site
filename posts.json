@@ -2,6 +2,31 @@
   "updated": "2026-12-01",
   "posts": [
     {
+      "id": "2026-12-01-h1b-deference-proposal",
+      "date": "2026-12-01",
+      "order": 2,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Same job, same company: why your next H-1B renewal could be judged from zero",
+      "summary": "DHS has proposed ending USCIS deference to prior approvals for same-employer extensions (about 208,000 a year). It is not final yet, and the existing 240-day rule still lets timely-filed extensions keep you working.",
+      "links": [
+        {
+          "label": "Federal Register: proposed rule (Oct 14, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/10/14/2026-20941"
+        },
+        {
+          "label": "Newsweek: H-1B renewals could face tougher reviews",
+          "url": "https://www.newsweek.com/h1b-visa-update-renewal-petitions-tougher-reviews-12561599"
+        },
+        {
+          "label": "USCIS M-274 §7.7: 240-day rule",
+          "url": "https://uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/70-evidence-of-employment-authorization-for-certain-categories/77-extensions-of-stay-for-other-nonimmigrant-categories"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DgaqggOpXLt/"
+    },
+    {
       "id": "2026-12-01-cap-gap-april-1",
       "date": "2026-12-01",
       "order": 1,
