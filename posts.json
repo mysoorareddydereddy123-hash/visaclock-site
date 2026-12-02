@@ -2,6 +2,27 @@
  "updated": "2026-12-02",
  "posts": [
   {
+   "id": "2026-12-02-parents-b2-i94-date",
+   "date": "2026-12-02",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Parents visiting on a B-2 visa? The I-94 date, not the visa stamp, decides when they must leave",
+   "summary": "A 10-year visitor visa only limits when parents can enter. Their I-94 'Admit Until' date (usually up to 6 months) sets the stay; staying even a day past it voids the visa, so file Form I-539 to extend before that date.",
+   "links": [
+    {
+     "label": "USCIS: Extend your stay",
+     "url": "https://uscis.gov/visit-united-states/extend-your-stay"
+    },
+    {
+     "label": "Nolo: Consequences of overstaying a visa or I-94",
+     "url": "https://www.nolo.com/legal-encyclopedia/consequences-of-overstaying-a-u-s-visa-or-i-94.html"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgdq0IpBA6N/"
+  },
+  {
    "id": "2026-12-02-f1-1040-vs-1040nr-refund",
    "date": "2026-12-02",
    "order": 2,
