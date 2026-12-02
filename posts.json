@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "posts": [
+  {
+   "id": "2026-12-02-h1b-portability-start-at-filing",
+   "date": "2026-12-02",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Switching jobs on H-1B? You can start when the new petition is filed, not approved",
+   "summary": "Under H-1B portability, you can begin work for a new employer once it properly files a new H-1B petition for you, if you're in valid status. Don't leave your current job before it's filed.",
+   "links": [
+    {
+     "label": "DOL Fact Sheet #62W: H-1B portability",
+     "url": "https://www.dol.gov/agencies/whd/fact-sheets/62w-H1B-portability"
+    }
+   ],
+   "image": "img/hiring.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgczhj0vEbt/"
+  },
   {
    "id": "2026-12-01-opt-travel-signature",
    "date": "2026-12-01",
