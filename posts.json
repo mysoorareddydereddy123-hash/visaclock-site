@@ -2,6 +2,31 @@
  "updated": "2026-12-02",
  "posts": [
   {
+   "id": "2026-12-02-f1-1040-vs-1040nr-refund",
+   "date": "2026-12-02",
+   "order": 2,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Filed a 1040 on F-1? Your refund may include a credit you can't claim",
+   "summary": "Most F-1 students are nonresidents for tax purposes and must file Form 1040-NR, which TurboTax doesn't support. A resident 1040 can add the American Opportunity Credit, which nonresidents can't claim; fix it with Form 1040-X and a corrected 1040-NR.",
+   "links": [
+    {
+     "label": "IRS: Instructions for Form 1040-X",
+     "url": "https://www.irs.gov/instructions/i1040x/ch02.html"
+    },
+    {
+     "label": "IRS Publication 970 (education credits)",
+     "url": "https://www.irs.gov/publications/p970"
+    },
+    {
+     "label": "TurboTax Help: Form 1040-NR",
+     "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-forms/turbotax-handle-form-1040-nr-nonresident-aliens/L6XqFCkC3_US_en_US"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/DgdPXBIBG-h/"
+  },
+  {
    "id": "2026-12-02-h1b-portability-start-at-filing",
    "date": "2026-12-02",
    "order": 1,
