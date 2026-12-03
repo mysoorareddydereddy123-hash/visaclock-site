@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "posts": [
+  {
+   "id": "2026-12-03-stem-opt-everify",
+   "date": "2026-12-03",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "STEM OPT only works with an employer enrolled in E-Verify",
+   "summary": "The 24-month STEM OPT extension requires an employer enrolled in E-Verify and in good standing, and your Form I-765 needs its E-Verify company ID. Ask HR for that number before you sign the offer.",
+   "links": [
+    {
+     "label": "Study in the States: STEM OPT extension",
+     "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-stem-optional-practical-training-opt-extension"
+    },
+    {
+     "label": "E-Verify FAQ: company ID for STEM OPT",
+     "url": "https://e-verify.gov/faq/my-employee-asked-for-our-e-verify-company-id-number-so-they-can-apply-for-a-stem-opt-extension"
+    },
+    {
+     "label": "E-Verify employer search",
+     "url": "https://e-verify.gov/e-verify-employer-search"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgfYwuxBNL7/"
+  },
   {
    "id": "2026-12-02-h1b-layoff-flying-home",
    "date": "2026-12-02",
