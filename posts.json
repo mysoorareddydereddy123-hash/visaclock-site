@@ -2,9 +2,30 @@
  "updated": "2026-12-03",
  "posts": [
   {
-   "id": "2026-12-03-stem-opt-everify",
+   "id": "2026-12-03-foreign-gift-form-3520",
    "date": "2026-12-03",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Gifts over $100,000 from family abroad need IRS Form 3520",
+   "summary": "US tax residents (most H-1B and green card holders) who receive more than $100,000 in a year from foreign individuals, with related givers like both parents counted together, must file Form 3520 Part IV by April 15. The gift is not taxed, but a missed form can cost 5% of the gift a month, up to 25%.",
+   "links": [
+    {
+     "label": "IRS: Large gifts or bequests from foreign persons",
+     "url": "https://www.irs.gov/businesses/gifts-from-foreign-person"
+    },
+    {
+     "label": "IRS: Instructions for Form 3520",
+     "url": "https://www.irs.gov/instructions/i3520"
+    }
+   ],
+   "image": "img/city.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgf0OrnS3zE/"
+  },
+  {
+   "id": "2026-12-03-stem-opt-everify",
+   "date": "2026-12-03",
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "STEM OPT only works with an employer enrolled in E-Verify",
