@@ -2,6 +2,27 @@
  "updated": "2026-12-02",
  "posts": [
   {
+   "id": "2026-12-02-h1b-layoff-flying-home",
+   "date": "2026-12-02",
+   "order": 4,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Laid off on H-1B? Flying home first can leave you stuck outside the US",
+   "summary": "When H-1B employment ends, the employer must notify USCIS, which revokes the old approval, so a valid visa stamp alone won't get you back in. Staying in the US and having a new employer file within the grace period keeps the faster route open.",
+   "links": [
+    {
+     "label": "U.S. Department of Labor: H-1B employee rights",
+     "url": "https://webapps.dol.gov/elaws/h1b/employee/en/en2.aspx"
+    },
+    {
+     "label": "USCIS: Options for workers after termination of employment",
+     "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/33e5356"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgd_PDRyqOd/"
+  },
+  {
    "id": "2026-12-02-parents-b2-i94-date",
    "date": "2026-12-02",
    "order": 3,
