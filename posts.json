@@ -2,6 +2,31 @@
  "updated": "2026-12-03",
  "posts": [
   {
+   "id": "2026-12-03-h4-stamping-employment-proof",
+   "date": "2026-12-03",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "H-4 stamping alone? Bring proof the H-1B job is still ongoing",
+   "summary": "An H-4 visa depends on the H-1B holder's status, and the approval notice alone doesn't show the job is current. University international offices advise H-4 applicants travelling without the H-1B spouse to carry an employer letter confirming current employment and recent pay stubs, along with the I-797 and marriage certificate.",
+   "links": [
+    {
+     "label": "Northwestern University: Visas for H-1B dependents",
+     "url": "https://www.northwestern.edu/international/international-scholars/h1b-employees/visas-for-spouses-children/index.html"
+    },
+    {
+     "label": "LSU Health New Orleans: Dependents travelling without the principal (PDF)",
+     "url": "https://www.lsuhsc.edu/administration/academic/ois/docs/Travel%20Dependents%20wo%20Principal%20Dec.%202022%20final.pdf"
+    },
+    {
+     "label": "University of Hawaiʻi: H-4 dependents",
+     "url": "https://manoa.hawaii.edu/fsis/h1b/h4/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DggPChgKhx5/"
+  },
+  {
    "id": "2026-12-03-foreign-gift-form-3520",
    "date": "2026-12-03",
    "order": 1,
