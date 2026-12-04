@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "posts": [
+  {
+   "id": "2026-12-04-premium-processing-rule",
+   "date": "2026-12-04",
+   "order": 1,
+   "category": "news",
+   "tag": "Video",
+   "title": "White House clears USCIS proposal to change premium processing timeframes",
+   "summary": "On Dec 2, OIRA finished reviewing USCIS's proposed rule \"Amending the Premium Processing Timeframe\" (RIN 1615-AD25). The text isn't public and nothing changes yet: H-1B premium is still 15 business days, OPT/STEM OPT 30, and if USCIS misses the deadline it must refund the fee.",
+   "links": [
+    {
+     "label": "Reginfo.gov: OIRA review of RIN 1615-AD25",
+     "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1568761"
+    },
+    {
+     "label": "eCFR: 8 CFR 106.4 premium processing",
+     "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106/section-106.4"
+    },
+    {
+     "label": "Federal Register: premium processing fee adjustment",
+     "url": "https://www.federalregister.gov/documents/2026/01/12/2026-00321/adjustment-to-premium-processing-fees"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgh9FVUgXOR/"
+  },
   {
    "id": "2026-12-03-senate-ds-vote",
    "date": "2026-12-03",
