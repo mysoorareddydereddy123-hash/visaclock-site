@@ -2,6 +2,31 @@
  "updated": "2026-12-03",
  "posts": [
   {
+   "id": "2026-12-03-senate-ds-vote",
+   "date": "2026-12-03",
+   "order": 4,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Senate votes 46-52 against overturning the 4-year F-1 rule; D/S still stands",
+   "summary": "On Dec 2 the Senate voted 46-52 against taking up Sen. Durbin's resolution to cancel the DHS rule capping F-1/J-1 stays at up to 4 years. The vote doesn't revive the rule: a federal judge vacated it on Nov 16, so duration of status stays in effect nationwide. The government can still appeal.",
+   "links": [
+    {
+     "label": "India West: US Senate blocks vote on student visa resolution",
+     "url": "https://indiawest.com/us-senate-votes-against-protection-for-international-students/"
+    },
+    {
+     "label": "India New England News: Senate rejects effort to block fixed stay limits",
+     "url": "https://indianewengland.com/u-s-senate-rejects-effort-to-block-fixed-stay-limits-for-international-students/"
+    },
+    {
+     "label": "NAFSA: D/S rule litigation tracker",
+     "url": "https://www.nafsa.org/legal-defense-DS"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/DggjvsRzYDd/"
+  },
+  {
    "id": "2026-12-03-h4-stamping-employment-proof",
    "date": "2026-12-03",
    "order": 3,
