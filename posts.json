@@ -2,6 +2,27 @@
  "updated": "2026-12-04",
  "posts": [
   {
+   "id": "2026-12-04-stem-opt-grace-period",
+   "date": "2026-12-04",
+   "order": 2,
+   "category": "tips",
+   "tag": "Video",
+   "title": "STEM OPT: you can't apply once your OPT card has ended",
+   "summary": "USCIS must receive your STEM OPT application before the end date on your post-completion OPT EAD. Once you're in the grace period, you can't apply at all. File up to 90 days early, within 60 days of your DSO's STEM OPT I-20.",
+   "links": [
+    {
+     "label": "Study in the States: file STEM OPT before your initial OPT expires",
+     "url": "https://studyinthestates.dhs.gov/2016/03/students-file-stem-opt-extension-your-initial-opt-expires"
+    },
+    {
+     "label": "Northwestern OIS: STEM OPT deadlines",
+     "url": "https://www.northwestern.edu/international/international-students/student-employment/f-1-practical-training/stem-opt/"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgiYwVjhDkZ/"
+  },
+  {
    "id": "2026-12-04-premium-processing-rule",
    "date": "2026-12-04",
    "order": 1,
