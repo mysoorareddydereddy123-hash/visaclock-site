@@ -2,6 +2,31 @@
  "updated": "2026-12-04",
  "posts": [
   {
+   "id": "2026-12-04-us-born-baby-india-visa",
+   "date": "2026-12-04",
+   "order": 3,
+   "category": "travel",
+   "tag": "Video",
+   "title": "US-born baby flying to India? She needs her own Indian visa",
+   "summary": "A child born in the US is a US citizen and must leave the US on a US passport, so she needs Indian entry papers: an e-Visa (her own application, at least 4 days before arrival) or an OCI card.",
+   "links": [
+    {
+     "label": "travel.state.gov: Dual nationality travelers",
+     "url": "https://travel.state.gov/content/travel/en/international-travel/before-you-go/travelers-with-special-considerations/Dual-Nationality-Travelers.html"
+    },
+    {
+     "label": "Government of India: e-Visa (eligibility and FAQ)",
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html"
+    },
+    {
+     "label": "CGI San Francisco: OCI FAQ",
+     "url": "https://www.cgisf.gov.in/page/faq-s-on-oci/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgiz9T1vSVt/"
+  },
+  {
    "id": "2026-12-04-stem-opt-grace-period",
    "date": "2026-12-04",
    "order": 2,
