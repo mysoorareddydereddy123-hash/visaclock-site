@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "posts": [
+  {
+   "id": "2026-12-05-dol-audit-h1b-perm",
+   "date": "2026-12-05",
+   "order": 1,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Labor Department watchdog opens a nationwide audit of H-1B and PERM",
+   "summary": "On Dec 4, the DOL Inspector General announced an audit of whether U.S. workers got a fair chance at PERM jobs before green card sponsorship. The audit itself cancels no H-1B or green card case; separately, DOL can move to revoke a labor certification it finds not justified (20 CFR 656.32).",
+   "links": [
+    {
+     "label": "DOL OIG: PERM recruitment audit memo",
+     "url": "https://www.oig.dol.gov/public/oaprojects/PERM Recruitment Process_071426.pdf"
+    },
+    {
+     "label": "20 CFR 656.32 (revocation)",
+     "url": "https://www.law.cornell.edu/cfr/text/20/656.32"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgkiDWWMkKP/"
+  },
   {
    "id": "2026-12-04-ibm-i140-180-day-rule",
    "date": "2026-12-04",
