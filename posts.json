@@ -2,6 +2,27 @@
  "updated": "2026-12-05",
  "posts": [
   {
+   "id": "2026-12-05-h4-ead-receipt",
+   "date": "2026-12-05",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "H-4 EAD renewal pending? Your receipt no longer extends your work permit",
+   "summary": "For EAD renewals filed on or after Oct 30, 2025, DHS removed the automatic extension (final rule Oct 14, 2026). If an H-4 EAD expires while the renewal is pending, work must stop; USCIS recommends filing up to 180 days before expiry.",
+   "links": [
+    {
+     "label": "Federal Register: final rule (Oct 14, 2026)",
+     "url": "https://www.federalregister.gov/documents/2026/10/14/2026-20955/removal-of-automatic-extensions-for-certain-employment-authorization-documents"
+    },
+    {
+     "label": "Federal Register: interim rule (Oct 30, 2025)",
+     "url": "https://www.federalregister.gov/documents/2025/10/30/2025-19702/removal-of-the-automatic-extension-of-employment-authorization-documents"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DglZCf3B3GF/"
+  },
+  {
    "id": "2026-12-05-opt-abroad-clock",
    "date": "2026-12-05",
    "order": 2,
