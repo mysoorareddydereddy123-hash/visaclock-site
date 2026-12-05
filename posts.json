@@ -2,6 +2,31 @@
  "updated": "2026-12-04",
  "posts": [
   {
+   "id": "2026-12-04-ibm-i140-180-day-rule",
+   "date": "2026-12-04",
+   "order": 4,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Leaving IBM? An I-140 approved 180+ days ago stays approved",
+   "summary": "IBM Consulting is ending most visa and green card sponsorship, with a reported Dec 31 last day for affected workers. If your I-140 was approved at least 180 days before a withdrawal, it stays approved and your priority date can carry to a new employer's petition.",
+   "links": [
+    {
+     "label": "eCFR: 8 CFR 205.1 (180-day rule)",
+     "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-205/section-205.1"
+    },
+    {
+     "label": "Al Jazeera / Reuters: IBM ends most consulting sponsorships",
+     "url": "https://www.aljazeera.com/economy/2026/11/10/ibms-biggest-division-ends-most-us-foreign-worker-sponsorships"
+    },
+    {
+     "label": "Business Standard: IBM job cuts and H-1B options by Dec 31",
+     "url": "https://www.business-standard.com/immigration/ibm-job-cuts-how-h-1b-workers-can-protect-visas-green-cards-by-dec-31-126120300851_1.html"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgjJDW_T_KP/"
+  },
+  {
    "id": "2026-12-04-us-born-baby-india-visa",
    "date": "2026-12-04",
    "order": 3,
