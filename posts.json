@@ -2,6 +2,31 @@
  "updated": "2026-12-05",
  "posts": [
   {
+   "id": "2026-12-05-opt-abroad-clock",
+   "date": "2026-12-05",
+   "order": 2,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Unemployed on OPT? Days abroad still count toward your 90",
+   "summary": "SEVP's OPT guidance counts time outside the US during post-completion OPT as unemployment, unless you have a job and are on employer-approved leave or travelling for work. Count your days before booking a winter trip home.",
+   "links": [
+    {
+     "label": "SEVP OPT Policy Guidance (2010), section 7.1.8",
+     "url": "https://www.ice.gov/doclib/foia/policy/14-opt_policy_guidance_042010.pdf"
+    },
+    {
+     "label": "Temple University ISSS: OPT unemployment",
+     "url": "https://global.temple.edu/isss/student-resources/current-students/f-1-student/f-1-employment-options/optional-practical-training-opt/post-completion-opt/opt-unemployment"
+    },
+    {
+     "label": "Binghamton University: counting days of unemployment",
+     "url": "https://www.binghamton.edu/international/student-scholar-services/employment/dayunemp.html"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgk9-maqqN8/"
+  },
+  {
    "id": "2026-12-05-dol-audit-h1b-perm",
    "date": "2026-12-05",
    "order": 1,
