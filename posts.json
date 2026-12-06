@@ -2,6 +2,27 @@
  "updated": "2026-12-06",
  "posts": [
   {
+   "id": "2026-12-06-h4-child-turns-21",
+   "date": "2026-12-06",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "H-4 children: status ends at 21, whatever the I-94 says",
+   "summary": "H-4 is only for unmarried children under 21. A later I-94 date or years in the green card line don't extend it; the usual fix, an F-1 change of status, should reach USCIS before the 21st birthday.",
+   "links": [
+    {
+     "label": "University of Hawaii at Manoa: H-4 Dependents",
+     "url": "https://manoa.hawaii.edu/fsis/h1b/h4/"
+    },
+    {
+     "label": "UT Arlington: H-4 to F-1 change of status",
+     "url": "https://uta.edu/student-affairs/oie/isss/change-of-status/h-4-to-f-1"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgn9iWsyVoc/"
+  },
+  {
    "id": "2026-12-06-opt-filed-abroad",
    "date": "2026-12-06",
    "order": 1,
