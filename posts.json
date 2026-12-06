@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "posts": [
+  {
+   "id": "2026-12-06-vb-retrogression",
+   "date": "2026-12-06",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Green card dates may move back: the December visa bulletin warning",
+   "summary": "The December 2026 Visa Bulletin keeps EB-2 and EB-3 India final action dates in 2013 and 2014 and warns retrogression may be needed in coming months. In December, USCIS uses the Dates for Filing chart (Jan 15, 2015 for EB-2/EB-3 India) for I-485 filings.",
+   "links": [
+    {
+     "label": "State Dept: Visa Bulletin, December 2026 (PDF)",
+     "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf"
+    },
+    {
+     "label": "AILA: USCIS filing dates for December 2026",
+     "url": "https://www.aila.org/library/uscis-adjustment-of-status-filing-dates-for-december-2026"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgnGsezv7gP/",
+   "expires": "2026-12-31"
+  },
   {
    "id": "2026-12-05-221g-refusal",
    "date": "2026-12-05",
