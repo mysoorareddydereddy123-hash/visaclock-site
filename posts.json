@@ -2,6 +2,27 @@
  "updated": "2026-12-05",
  "posts": [
   {
+   "id": "2026-12-05-221g-refusal",
+   "date": "2026-12-05",
+   "order": 4,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Visa approved after a 221(g)? It still counts as a refusal",
+   "summary": "The State Department treats a 221(g) as a visa refusal even if the visa is issued later, so the DS-160 question about past refusals needs a Yes with an explanation. Requested documents must be sent within one year.",
+   "links": [
+    {
+     "label": "State Dept: Visa denials (221(g))",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html"
+    },
+    {
+     "label": "State Dept: Administrative processing",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/administrative-processing-information.html"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DgltVuzzN27/"
+  },
+  {
    "id": "2026-12-05-h4-ead-receipt",
    "date": "2026-12-05",
    "order": 3,
