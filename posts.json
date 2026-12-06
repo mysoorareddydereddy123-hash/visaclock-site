@@ -2,9 +2,34 @@
  "updated": "2026-12-06",
  "posts": [
   {
-   "id": "2026-12-06-vb-retrogression",
+   "id": "2026-12-06-opt-filed-abroad",
    "date": "2026-12-06",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Graduating in December? Don't file OPT from abroad",
+   "summary": "USCIS denies post-completion OPT applications filed from outside the US, and leaving during the 60-day grace period ends it. File, and wait until USCIS receives it, before you fly home.",
+   "links": [
+    {
+     "label": "USC OIS: Post-Completion OPT",
+     "url": "https://ois.usc.edu/employment/post-completion-opt/"
+    },
+    {
+     "label": "Penn ISSS: OPT USCIS application",
+     "url": "https://global.upenn.edu/isss/opt-uscis/"
+    },
+    {
+     "label": "Study in the States: your post-completion grace period",
+     "url": "https://studyinthestates.dhs.gov/2019/07/students-understand-your-post-completion-grace-period"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgniHstBvT9/"
+  },
+  {
+   "id": "2026-12-06-vb-retrogression",
+   "date": "2026-12-06",
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "Green card dates may move back: the December visa bulletin warning",
