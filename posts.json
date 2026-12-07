@@ -2,6 +2,35 @@
  "updated": "2026-12-07",
  "posts": [
   {
+   "id": "2026-12-07-kid-passport-i94",
+   "date": "2026-12-07",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Your child's passport can end their US stay before your H-1B does",
+   "summary": "CBP can limit an H-1B or H-4 admission to the passport's expiry date, and Indian passports for kids under 15 last only 5 years. After winter travel, check every family member's I-94 against their passport.",
+   "links": [
+    {
+     "label": "CBP: Get your I-94",
+     "url": "https://i94.cbp.dhs.gov/"
+    },
+    {
+     "label": "Tufts: Checking status expiration (H-1B and H-4)",
+     "url": "https://icenter.tufts.edu/immigration/h1b-employees/h1b-expiration/"
+    },
+    {
+     "label": "Davis Wright Tremaine: I-94 pitfalls",
+     "url": "https://www.dwt.com/blogs/employment-labor-and-benefits/2024/05/electronic-form-i-94-creating-compliance-problems"
+    },
+    {
+     "label": "Business Today: child passport rule change",
+     "url": "https://www.businesstoday.in/india/story/changes-in-passport-rules-child-passports-issued-under-15-years-to-be-valid-for-five-years-556320-2026-09-18"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DgqiY3yxoQJ/"
+  },
+  {
    "id": "2026-12-07-opt-30-day-rule",
    "date": "2026-12-07",
    "order": 2,
