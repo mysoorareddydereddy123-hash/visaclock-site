@@ -2,6 +2,31 @@
  "updated": "2026-12-07",
  "posts": [
   {
+   "id": "2026-12-07-opt-30-day-rule",
+   "date": "2026-12-07",
+   "order": 2,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Your OPT application has a 30-day deadline that starts before you graduate",
+   "summary": "USCIS must receive your I-765 within 30 days of your DSO recommending OPT in SEVIS, or the request is denied, even if you're still within 60 days of graduation. Check your OPT I-20 date and add 30 days.",
+   "links": [
+    {
+     "label": "Study in the States: Timely filing for OPT",
+     "url": "https://studyinthestates.dhs.gov/2014/12/timely-filing-optional-practical-training"
+    },
+    {
+     "label": "Penn ISSS: OPT USCIS application",
+     "url": "https://global.upenn.edu/isss/opt-uscis/"
+    },
+    {
+     "label": "Georgia Tech OIE: OPT filing reminder",
+     "url": "https://isss.oie.gatech.edu/node/3142"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgqGs2Es1xu/"
+  },
+  {
    "id": "2026-12-07-visa-wait-parents",
    "date": "2026-12-07",
    "order": 1,
