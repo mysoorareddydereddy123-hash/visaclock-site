@@ -2,6 +2,27 @@
  "updated": "2026-12-06",
  "posts": [
   {
+   "id": "2026-12-06-h1b-social-media-public",
+   "date": "2026-12-06",
+   "order": 4,
+   "category": "tips",
+   "tag": "Video",
+   "title": "H-1B or H-4 stamping? Your social media profiles must be public",
+   "summary": "Since Dec 15, 2025, the State Department runs a mandatory online presence review for every H-1B and H-4 visa applicant and asks them to set all social media profiles to public before the interview.",
+   "links": [
+    {
+     "label": "SHRM: State Dept adds social media review for H-1B, H-4",
+     "url": "https://www.shrm.org/topics-tools/news/state-dept-adds-social-media-review-h1b-visa-applicants"
+    },
+    {
+     "label": "University of Hawaii FSIS alert",
+     "url": "https://manoa.hawaii.edu/fsis/2025/12/05/u-s-immigration-alert-expanded-online-presence-review-for-h-1b-and-h-4-visa-applicants-effective-december-15/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DgoR_-cBNHA/"
+  },
+  {
    "id": "2026-12-06-h4-child-turns-21",
    "date": "2026-12-06",
    "order": 3,
