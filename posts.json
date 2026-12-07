@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "posts": [
+  {
+   "id": "2026-12-07-visa-wait-parents",
+   "date": "2026-12-07",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Student visa waits fell to about 15 days in New Delhi, but parents' visitor visas still take 6+ months",
+   "summary": "The State Department's Nov 24 wait-time update shows student interviews in New Delhi under 15 days, while B1/B2 visitor visas take six months or more at every Indian consulate. Parents whose full-validity B1/B2 expired less than 12 months ago may be able to renew without an interview.",
+   "links": [
+    {
+     "label": "Business Standard: US visa wait, 15 days for students, 9 months for tourists",
+     "url": "https://www.business-standard.com/immigration/us-visa-wait-15-days-for-students-9-months-for-tourists-in-delhi-126120200555_1.html"
+    },
+    {
+     "label": "State Department: Interview Waiver Update (Sept 18, 2025)",
+     "url": "https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dgprae_yXYt/"
+  },
   {
    "id": "2026-12-06-h1b-social-media-public",
    "date": "2026-12-06",
