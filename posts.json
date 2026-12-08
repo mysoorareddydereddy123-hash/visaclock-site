@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "posts": [
+    {
+      "id": "2026-12-08-i765-online-fee",
+      "date": "2026-12-08",
+      "order": 1,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Green card work permits can now be filed online, but not if yours is fee-exempt",
+      "summary": "On Dec 7, USCIS added online I-765 filing for people with a pending I-485 (c)(9) and J-2 dependents (c)(5). If you filed your I-485 with its fee before April 1, 2024, your work permit is fee-exempt: USCIS says to mail a paper form, because an online payment won't be refunded.",
+      "links": [
+        {
+          "label": "USCIS: Forms available to file online",
+          "url": "https://www.uscis.gov/file-online/forms-available-to-file-online"
+        },
+        {
+          "label": "USCIS announcement on X (Dec 7)",
+          "url": "https://x.com/USCIS/status/2129999089836364165"
+        },
+        {
+          "label": "Indian Eagle: what the change means",
+          "url": "https://www.indianeagle.com/traveldiary/uscis-online-form-i-765-j2-i485"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DgsRFzjIwXW/"
+    },
     {
       "id": "2026-12-07-expired-stamp-mexico",
       "date": "2026-12-07",
