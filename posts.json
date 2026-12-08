@@ -2,6 +2,27 @@
   "updated": "2026-12-08",
   "posts": [
     {
+      "id": "2026-12-08-opt-card-late",
+      "date": "2026-12-08",
+      "order": 2,
+      "category": "tips",
+      "tag": "Video",
+      "title": "OPT Survival Guide, Part 1: your unemployment clock starts on the card's start date, not the day it arrives",
+      "summary": "Post-completion OPT unemployment days count from the start date printed on your EAD, even if the card reaches you weeks later, and you can't start work until you hold the card. Write down your approved start date and talk to your DSO early if the card is delayed.",
+      "links": [
+        {
+          "label": "University of Michigan: On OPT",
+          "url": "https://internationalcenter.umich.edu/students/f1-students/on-opt"
+        },
+        {
+          "label": "ASU ISSC: Calculating your OPT unemployment days",
+          "url": "https://issc.asu.edu/news/calculating-your-opt-unemployment-days"
+        }
+      ],
+      "image": "img/opt.jpg",
+      "instagram": "https://www.instagram.com/reel/DgssUgjtUg7/"
+    },
+    {
       "id": "2026-12-08-i765-online-fee",
       "date": "2026-12-08",
       "order": 1,
