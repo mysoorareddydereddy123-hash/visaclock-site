@@ -2,6 +2,27 @@
   "updated": "2026-12-08",
   "posts": [
     {
+      "id": "2026-12-08-mom-pickle-declare",
+      "date": "2026-12-08",
+      "order": 3,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Winter Travel Watch, Part 1: parents bringing homemade food? The fine is for not declaring it",
+      "summary": "Travelers must declare food and other agricultural items to CBP. If you declare everything you won't face a penalty (USDA APHIS); not declaring can bring a civil penalty of up to $1,000 for a first-time, non-commercial offense (CBP).",
+      "links": [
+        {
+          "label": "CBP: Bringing agricultural products into the US",
+          "url": "https://www.cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states"
+        },
+        {
+          "label": "USDA APHIS: Traveling from another country",
+          "url": "https://www.aphis.usda.gov/node/2203"
+        }
+      ],
+      "image": "img/travel.jpg",
+      "instagram": "https://www.instagram.com/reel/DgtIFtLN6bw/"
+    },
+    {
       "id": "2026-12-08-opt-card-late",
       "date": "2026-12-08",
       "order": 2,
