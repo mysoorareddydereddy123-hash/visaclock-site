@@ -2,9 +2,34 @@
  "updated": "2026-12-09",
  "posts": [
   {
-   "id": "2026-12-09-dol-h1b-wage-rule-cleared",
+   "id": "2026-12-09-opt-report-employer-sevp",
    "date": "2026-12-09",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "On OPT? SEVIS can't see your job unless you report it",
+   "summary": "Post-completion OPT students must report a new employer or job change within 10 days. With no employer on file, SEVIS can count you as unemployed; in May 2025 SEVP emailed such students a 15-day warning before possible termination. Check your SEVP Portal and tell your DSO.",
+   "links": [
+    {
+     "label": "Study in the States: SEVP Portal reporting",
+     "url": "https://studyinthestates.dhs.gov/sevp-portal-help/maintain-information/opt-student-reporting-requirements"
+    },
+    {
+     "label": "NAFSA: SEVP notices to OPT students without employer info",
+     "url": "https://www.nafsa.org/regulatory-information/sevp-sends-notices-opt-students-without-employer-information-sevis"
+    },
+    {
+     "label": "Carnegie Mellon OIE: post-completion OPT reporting",
+     "url": "https://www.cmu.edu/oie/employment/opt-reporting.html"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DgvsYI4ot5f/"
+  },
+  {
+   "id": "2026-12-09-dol-h1b-wage-rule-cleared",
+   "date": "2026-12-09",
+   "order": 2,
    "category": "visa",
    "tag": "Breaking",
    "title": "DOL's final H-1B and PERM wage rule clears White House review",
@@ -29,7 +54,7 @@
   {
    "id": "2026-12-09-uscis-address-rule",
    "date": "2026-12-09",
-   "order": 2,
+   "order": 3,
    "category": "visa",
    "tag": "Breaking",
    "title": "USCIS: a USPS mail forwarding order won't update your immigration address",
