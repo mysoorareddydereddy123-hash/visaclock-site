@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "posts": [
+  {
+   "id": "2026-12-09-uscis-address-rule",
+   "date": "2026-12-09",
+   "order": 1,
+   "category": "visa",
+   "tag": "Breaking",
+   "title": "USCIS: a USPS mail forwarding order won't update your immigration address",
+   "summary": "USCIS updated its address-reporting guidance on Dec 9 (effective Jan 8, 2027). Most noncitizens must report a move to USCIS within 10 days through their online account or Form AR-11; USPS forwarding doesn't count and returned notices won't be re-sent. The 10-day rule itself isn't new; F-1 students still report through their DSO too.",
+   "links": [
+    {
+     "label": "Murthy Law Firm summary",
+     "url": "https://www.murthy.com/2026/12/09/newsflash-uscis-updates-policy-manual-on-change-of-address-requirements-and-penalties/"
+    },
+    {
+     "label": "Envoy Global summary",
+     "url": "https://www.envoyglobal.com/news-alert/uscis-updates-change-of-address-reporting-guidance/"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DgvcLToB3Xy/"
+  },
   {
    "id": "2026-12-08-h4-ead-bill",
    "date": "2026-12-08",
