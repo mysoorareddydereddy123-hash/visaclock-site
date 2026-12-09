@@ -2,6 +2,32 @@
   "updated": "2026-12-08",
   "posts": [
     {
+      "id": "2026-12-08-shutdown-friday",
+      "date": "2026-12-08",
+      "order": 4,
+      "category": "news",
+      "tag": "Video",
+      "title": "Shutdown possible after Friday: what keeps running for H-1B, OPT and green card cases",
+      "summary": "Federal funding runs out at 12 a.m. on Dec 12 unless Congress acts. USCIS is fee-funded and expected to keep processing; E-Verify went offline on day one of the Oct 2025 shutdown, and DOL's 2026 plan says labor certifications will continue. Employers with urgent LCAs may want to file this week.",
+      "links": [
+        {
+          "label": "CBS News: House unveils short-term funding bill (Dec 8)",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+        },
+        {
+          "label": "Fragomen: planning for a possible shutdown after Dec 11",
+          "url": "https://www.fragomen.com/insights/united-states-planning-for-a-possible-federal-shutdown-after-december-11.html"
+        },
+        {
+          "label": "DOL lapse in appropriations plan (Jan 30, 2026)",
+          "url": "https://www.dol.gov/sites/dolgov/files/general/plans/dol-contingency-plan.pdf"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DgtcWDfCO8J/",
+      "expires": "2026-12-12"
+    },
+    {
       "id": "2026-12-08-mom-pickle-declare",
       "date": "2026-12-08",
       "order": 3,
