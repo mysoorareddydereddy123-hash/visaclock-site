@@ -2,9 +2,34 @@
  "updated": "2026-12-09",
  "posts": [
   {
-   "id": "2026-12-09-uscis-address-rule",
+   "id": "2026-12-09-dol-h1b-wage-rule-cleared",
    "date": "2026-12-09",
    "order": 1,
+   "category": "visa",
+   "tag": "Breaking",
+   "title": "DOL's final H-1B and PERM wage rule clears White House review",
+   "summary": "The White House finished reviewing the Labor Department's final prevailing wage rule for H-1B, H-1B1, E-3 and PERM on Dec 8, 2026; it is not published yet. The March proposal would lift wage levels from roughly the 17th-67th to the 34th-88th percentile. Today's wage levels still apply until the final rule takes effect.",
+   "links": [
+    {
+     "label": "Bloomberg Law report",
+     "url": "https://news.bloomberglaw.com/daily-labor-report/h-1b-mandated-worker-wage-overhaul-clears-white-house-review"
+    },
+    {
+     "label": "Envoy Global alert",
+     "url": "https://www.envoyglobal.com/news-alert/dols-h-1b-and-perm-prevailing-wage-rule-advances-through-federal-review/"
+    },
+    {
+     "label": "DOL proposed rule (Mar 27, 2026)",
+     "url": "https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+    }
+   ],
+   "image": "img/hiring.jpg",
+   "instagram": "https://www.instagram.com/reel/DgvhWcFKfUM/"
+  },
+  {
+   "id": "2026-12-09-uscis-address-rule",
+   "date": "2026-12-09",
+   "order": 2,
    "category": "visa",
    "tag": "Breaking",
    "title": "USCIS: a USPS mail forwarding order won't update your immigration address",
