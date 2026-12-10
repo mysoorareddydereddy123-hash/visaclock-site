@@ -2,6 +2,27 @@
   "updated": "2026-12-10",
   "posts": [
     {
+      "id": "2026-12-10-visa-screening-order",
+      "date": "2026-12-10",
+      "order": 2,
+      "category": "visa",
+      "tag": "Breaking",
+      "title": "New Trump order calls for tougher US visa screening",
+      "summary": "A Dec 10 executive order tells visa officers to weigh fraud, violence, trafficking and hostility toward Americans, and tells USCIS to adjust green card guidance. No visa type or start date is named yet.",
+      "links": [
+        {
+          "label": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/"
+        },
+        {
+          "label": "Fox News report",
+          "url": "https://www.foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DgyQDvOBExd/"
+    },
+    {
       "id": "2026-12-10-shutdown-senate-march-19",
       "date": "2026-12-10",
       "order": 1,
