@@ -2,9 +2,30 @@
  "updated": "2026-12-11",
  "posts": [
   {
-   "id": "2026-12-11-h4-spouse-study-f1",
+   "id": "2026-12-11-airport-withdrawal",
    "date": "2026-12-11",
    "order": 1,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Refused entry at a US airport? Withdrawal vs expedited removal",
+   "summary": "If CBP won't admit you, expedited removal brings a removal order and generally a 5-year bar; an officer may instead let you withdraw your application for admission (8 CFR 235.4), which leaves no removal order. It's the officer's call, not a right.",
+   "links": [
+    {
+     "label": "8 CFR 235.4 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/cfr/text/8/235.4"
+    },
+    {
+     "label": "8 USC 1182 (INA 212)",
+     "url": "https://www.law.cornell.edu/uscode/text/8/1182"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dg1KMZDBV7a/"
+  },
+  {
+   "id": "2026-12-11-h4-spouse-study-f1",
+   "date": "2026-12-11",
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "On H-4 and starting a US degree? You don't need F-1 to study",
