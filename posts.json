@@ -1,10 +1,35 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
+  {
+   "id": "2026-12-12-shutdown-averted",
+   "date": "2026-12-12",
+   "order": 1,
+   "category": "news",
+   "tag": "Video",
+   "title": "No shutdown: funding bill signed, E-Verify and DOL keep running",
+   "summary": "The Senate passed the House stopgap 82-14 and the President signed it on Dec 12, funding most agencies through March 19, 2027. E-Verify (needed for STEM OPT employers), DOL LCA/PERM processing, USCIS and consulates keep running; no visa rule changed.",
+   "links": [
+    {
+     "label": "Al Jazeera: Trump signs spending bill",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+    },
+    {
+     "label": "NPR: Senate funding vote",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+     "label": "House Appropriations section-by-section",
+     "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/Dg3Z55IhgRm/"
+  },
   {
    "id": "2026-12-11-airport-withdrawal",
    "date": "2026-12-11",
-   "order": 1,
+   "order": 2,
    "category": "travel",
    "tag": "Video",
    "title": "Refused entry at a US airport? Withdrawal vs expedited removal",
@@ -25,7 +50,7 @@
   {
    "id": "2026-12-11-h4-spouse-study-f1",
    "date": "2026-12-11",
-   "order": 2,
+   "order": 3,
    "category": "tips",
    "tag": "Video",
    "title": "On H-4 and starting a US degree? You don't need F-1 to study",
