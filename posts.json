@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "posts": [
+  {
+   "id": "2026-12-13-opt-20-hours",
+   "date": "2026-12-13",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "On OPT, a job under 20 hours a week can still count as unemployment",
+   "summary": "Post-completion OPT work should be at least 20 hours a week; under that, days can count toward the 90-day limit. Unpaid or volunteer work in your field can count at 20+ hours, and related jobs can add up.",
+   "links": [
+    {
+     "label": "Boston University ISSO: OPT employment types",
+     "url": "https://www.bu.edu/isso/employment-internships/student-off-campus-work-and-training/optional/optemployment-types"
+    },
+    {
+     "label": "Temple ISSS: OPT and unemployment",
+     "url": "https://global.temple.edu/isss/students/current-students/f-1-student/f-1-employment-options/campus-employment/optional-practical-training-opt/post-completion-opt/opt-and-unemployment"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/Dg5-6-XpMLB/"
+  },
   {
    "id": "2026-12-12-cbp-phone-search",
    "date": "2026-12-12",
