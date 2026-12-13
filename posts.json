@@ -2,9 +2,30 @@
  "updated": "2026-12-12",
  "posts": [
   {
-   "id": "2026-12-12-shutdown-averted",
+   "id": "2026-12-12-cbp-phone-search",
    "date": "2026-12-12",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Flying back on F-1, OPT or H-1B? What a CBP phone search can and can't open",
+   "summary": "A basic border search of your phone needs no suspicion; refusing the passcode can be weighed in a visa holder's admission. Officers switch off the network and search only what is stored on the device, not cloud-only data.",
+   "links": [
+    {
+     "label": "CBP: Border Search of Electronic Devices",
+     "url": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices"
+    },
+    {
+     "label": "MLT Aikins: CBP updates its device search directive",
+     "url": "https://www.mltaikins.com/insights/u-s-customs-and-border-protection-updates-border-search-of-electronic-devices-directive/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dg3vKFSBaJq/"
+  },
+  {
+   "id": "2026-12-12-shutdown-averted",
+   "date": "2026-12-12",
+   "order": 2,
    "category": "news",
    "tag": "Video",
    "title": "No shutdown: funding bill signed, E-Verify and DOL keep running",
