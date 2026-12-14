@@ -2,6 +2,27 @@
  "updated": "2026-12-13",
  "posts": [
   {
+   "id": "2026-12-13-pending-change-of-status-travel",
+   "date": "2026-12-13",
+   "order": 2,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Pending switch to F-1 or H-4? Leaving the US abandons it",
+   "summary": "USCIS treats a pending change of status as abandoned if you travel abroad before it is decided. To return in the new status you need that visa stamp from a US consulate.",
+   "links": [
+    {
+     "label": "USCIS Policy Manual: change of status to F-1",
+     "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8"
+    },
+    {
+     "label": "UCSF ISSO: changing status by travel vs in-country",
+     "url": "https://isso.ucsf.edu/node/12576"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dg6UteOCiuU/"
+  },
+  {
    "id": "2026-12-13-opt-20-hours",
    "date": "2026-12-13",
    "order": 1,
