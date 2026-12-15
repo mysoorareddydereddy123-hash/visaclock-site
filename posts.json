@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "posts": [
+    {
+      "id": "2026-12-15-h1b-wage-rule-next-filing",
+      "date": "2026-12-15",
+      "order": 1,
+      "category": "visa",
+      "tag": "Video",
+      "title": "Already on H-1B? The new pay rule applies at your next filing",
+      "summary": "DOL's final prevailing wage rule takes effect Feb 9, 2027. Any new LCA filed from that date, including extensions, job changes and amendments, must meet the higher wage levels (entry level moves from the 17th to the 34th percentile). Approvals before Feb 9 are not reopened.",
+      "links": [
+        {
+          "label": "Ogletree: DOL raises prevailing wage levels",
+          "url": "https://ogletree.com/insights-resources/blog-posts/dol-raises-prevailing-wage-levels-for-perm-h-1b-visas-and-other-employment-based-filings/"
+        },
+        {
+          "label": "Harris Beach Murtha: what changes and when",
+          "url": "https://www.harrisbeachmurtha.com/insights/dol-finalizes-higher-prevailing-wage-levels-for-h-1b-e-3-h-1b1-and-perm/"
+        }
+      ],
+      "image": "img/hiring.jpg",
+      "instagram": "https://www.instagram.com/reel/Dg-SRwHtjdw/"
+    },
     {
       "id": "2026-12-14-newborn-h4-visa-interview",
       "date": "2026-12-14",
