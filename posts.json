@@ -2,6 +2,27 @@
   "updated": "2026-12-15",
   "posts": [
     {
+      "id": "2026-12-15-december-grads-opt-4-dates",
+      "date": "2026-12-15",
+      "order": 3,
+      "category": "tips",
+      "tag": "Guide",
+      "title": "Graduating this month on F-1? File OPT within 30 days or it gets denied",
+      "summary": "USCIS must receive your I-765 within 30 days of your DSO's OPT recommendation and no later than 60 days after your program end date, while you are in the US. Your 90 unemployed days count from the EAD start date.",
+      "links": [
+        {
+          "label": "USC OIS: Post-completion OPT",
+          "url": "https://ois.usc.edu/employment/post-completion-opt/"
+        },
+        {
+          "label": "Univ. of Rochester ISO: Applying for OPT",
+          "url": "https://www.rochester.edu/iso/current-students/working/f-1-opt/applying/"
+        }
+      ],
+      "image": "img/opt.jpg",
+      "instagram": "https://www.instagram.com/p/Dg_IIfNnZ1h/"
+    },
+    {
       "id": "2026-12-15-h1b-withdrawal-sevis-fix",
       "date": "2026-12-15",
       "order": 1,
