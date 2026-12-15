@@ -2,9 +2,30 @@
   "updated": "2026-12-15",
   "posts": [
     {
-      "id": "2026-12-15-h1b-wage-rule-next-filing",
+      "id": "2026-12-15-h1b-withdrawal-sevis-fix",
       "date": "2026-12-15",
       "order": 1,
+      "category": "tips",
+      "tag": "Video",
+      "title": "H-1B approved, then laid off? The withdrawal must reach USCIS before Oct 1",
+      "summary": "If a change-of-status H-1B is withdrawn and USCIS receives it before Oct 1, you stay in F-1. Give your DSO the USCIS withdrawal acknowledgement so they can request a SEVIS data fix; after Oct 1 you would need Form I-539 to return to F-1.",
+      "links": [
+        {
+          "label": "USCIS: Extension of post-completion OPT and F-1 status (cap-gap)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students"
+        },
+        {
+          "label": "SEVP: F-1 cap-gap extension guide",
+          "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-status/f-1-cap-gap-extension"
+        }
+      ],
+      "image": "img/opt.jpg",
+      "instagram": "https://www.instagram.com/reel/Dg-tPRITnKI/"
+    },
+    {
+      "id": "2026-12-15-h1b-wage-rule-next-filing",
+      "date": "2026-12-15",
+      "order": 2,
       "category": "visa",
       "tag": "Video",
       "title": "Already on H-1B? The new pay rule applies at your next filing",
