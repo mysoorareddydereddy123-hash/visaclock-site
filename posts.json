@@ -2,9 +2,34 @@
   "updated": "2026-12-14",
   "posts": [
     {
-      "id": "2026-12-14-flying-home-on-opt-5-checks",
+      "id": "2026-12-14-premium-processing-proposal",
       "date": "2026-12-14",
       "order": 1,
+      "category": "visa",
+      "tag": "Breaking",
+      "title": "USCIS proposes slower premium processing: nothing changes yet",
+      "summary": "A DHS proposed rule would start the premium clock only once USCIS has everything it needs, restart it after biometrics or an interview, and give EB-1A/EB-1B 30 business days instead of 15. It covers H-1B, I-140, I-539 and OPT/STEM OPT premium requests. Current timeframes still apply.",
+      "links": [
+        {
+          "label": "Federal Register public inspection: Amending the Premium Processing Timeframe",
+          "url": "https://public-inspection.federalregister.gov/2026-25482.pdf"
+        },
+        {
+          "label": "Boundless: what the proposal would change",
+          "url": "https://www.boundless.com/blog/dhs-proposes-premium-processing-timeframe-changes"
+        },
+        {
+          "label": "Murthy Law Firm NewsFlash",
+          "url": "https://www.murthy.com/2026/12/14/newsflash-dhs-proposes-changes-to-premium-processing-timeframes-and-fee-retention/"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/Dg8uUF7q7pN/"
+    },
+    {
+      "id": "2026-12-14-flying-home-on-opt-5-checks",
+      "date": "2026-12-14",
+      "order": 2,
       "category": "travel",
       "tag": "Guide",
       "title": "Flying home on OPT this winter? Check these 5 things first",
