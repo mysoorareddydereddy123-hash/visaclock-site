@@ -2,6 +2,27 @@
   "updated": "2026-12-14",
   "posts": [
     {
+      "id": "2026-12-14-newborn-h4-visa-interview",
+      "date": "2026-12-14",
+      "order": 3,
+      "category": "tips",
+      "tag": "Video",
+      "title": "Baby born in India on H-1B or H-4? Even newborns need an in-person visa interview",
+      "summary": "A baby born in India to parents on H-1B/H-4 needs an Indian passport and an H-4 visa, and the US Embassy in India says every applicant, newborns included, must attend the interview in person. Plan the passport and visa slot before booking flights back.",
+      "links": [
+        {
+          "label": "State Dept: Interview Waiver Update",
+          "url": "https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html"
+        },
+        {
+          "label": "Business Today: Embassy on minors' interviews",
+          "url": "https://businesstoday.in/nri/visa/story/us-visa-rule-change-embassy-clarifies-whether-minors-need-to-be-present-for-in-person-interviews-a-rule-parents-often-miss-549250-2026-08-15"
+        }
+      ],
+      "image": "img/travel.jpg",
+      "instagram": "https://www.instagram.com/reel/Dg84x-ZqWGf/"
+    },
+    {
       "id": "2026-12-14-premium-processing-proposal",
       "date": "2026-12-14",
       "order": 1,
