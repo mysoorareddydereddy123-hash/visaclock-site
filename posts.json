@@ -2,9 +2,30 @@
  "updated": "2026-12-16",
  "posts": [
   {
-   "id": "2026-12-16-visa-in-old-passport",
+   "id": "2026-12-16-campus-job-ends-at-graduation",
    "date": "2026-12-16",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "December grad on F-1? Your campus job ends on your I-20 end date",
+   "summary": "On-campus work stops on the program end date on your I-20, even if your department keeps scheduling you. The 60-day grace period lets you stay, not work; start again only on your OPT EAD start date.",
+   "links": [
+    {
+     "label": "ASU ISSC: Graduation and next steps for F-1 students",
+     "url": "https://issc.asu.edu/news/graduation-and-next-steps-f-1-students"
+    },
+    {
+     "label": "Stony Brook VISA: F-1 grace period",
+     "url": "https://www.stonybrook.edu/visa/f-1-students/time-off/f1-grace-period.html"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/DhBSEl3Bc5h/"
+  },
+  {
+   "id": "2026-12-16-visa-in-old-passport",
+   "date": "2026-12-16",
+   "order": 2,
    "category": "travel",
    "tag": "Video",
    "title": "Renewed your passport? Carry the old one too: your US visa is still in it",
