@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "posts": [
+  {
+   "id": "2026-12-16-visa-in-old-passport",
+   "date": "2026-12-16",
+   "order": 1,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Renewed your passport? Carry the old one too: your US visa is still in it",
+   "summary": "A valid US visa stays usable in an old, cancelled passport. Travel with both passports; never peel the visa out, because the State Department says a removed visa is no longer valid.",
+   "links": [
+    {
+     "label": "travel.state.gov: Visas FAQ, The Basics",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/frequently-asked-questions/about-basics.html"
+    },
+    {
+     "label": "immihelp: Indian passport renewal in the USA",
+     "url": "https://www.immihelp.com/indian-passport-services-in-usa/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhA2s3RKU3f/"
+  },
   {
    "id": "2026-12-15-h1b-extension-pending-travel",
    "date": "2026-12-15",
