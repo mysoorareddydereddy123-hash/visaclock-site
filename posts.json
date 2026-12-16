@@ -2,9 +2,30 @@
  "updated": "2026-12-16",
  "posts": [
   {
-   "id": "2026-12-16-campus-job-ends-at-graduation",
+   "id": "2026-12-16-h1b-laid-off-60-day-options",
    "date": "2026-12-16",
    "order": 1,
+   "category": "visa",
+   "tag": "Guide",
+   "title": "Laid off on H-1B? You have up to 60 days: your 4 options",
+   "summary": "The grace period lasts up to 60 days or until your I-94 ends, whichever is sooner. Within it you can get a new H-1B petition filed, change status, rely on a pending green card case, or leave (your employer owes a reasonable fare home). A DHS proposal to end the grace period is not final.",
+   "links": [
+    {
+     "label": "USCIS: Options for nonimmigrant workers following termination of employment",
+     "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/33e5356"
+    },
+    {
+     "label": "Federal Register: Eliminating the discretionary 60-day grace period (proposed rule)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/p/DhBs_8InV_l/"
+  },
+  {
+   "id": "2026-12-16-campus-job-ends-at-graduation",
+   "date": "2026-12-16",
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "December grad on F-1? Your campus job ends on your I-20 end date",
@@ -25,7 +46,7 @@
   {
    "id": "2026-12-16-visa-in-old-passport",
    "date": "2026-12-16",
-   "order": 2,
+   "order": 3,
    "category": "travel",
    "tag": "Video",
    "title": "Renewed your passport? Carry the old one too: your US visa is still in it",
