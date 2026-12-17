@@ -2,9 +2,30 @@
  "updated": "2026-12-17",
  "posts": [
   {
-   "id": "2026-12-17-i131-edition",
+   "id": "2026-12-17-f2-fulltime-study",
    "date": "2026-12-17",
    "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "On F-2? Full-time study needs F-1 approved first",
+   "summary": "F-2 spouses may study part time (below full time) at an SEVP-certified school, or take recreational classes. A full-time degree program needs a change to F-1 approved before classes start.",
+   "links": [
+    {
+     "label": "Study in the States: part-time study for dependents",
+     "url": "https://studyinthestates.dhs.gov/2015/06/dependents-offered-part-time-study-opportunities"
+    },
+    {
+     "label": "Boston University ISSO: dependents",
+     "url": "https://www.bu.edu/isso/students/dependents"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/DhESaHVoEma/"
+  },
+  {
+   "id": "2026-12-17-i131-edition",
+   "date": "2026-12-17",
+   "order": 2,
    "category": "visa",
    "tag": "Video",
    "title": "Form I-131: only the 04/22/26 edition is accepted from Dec 21",
