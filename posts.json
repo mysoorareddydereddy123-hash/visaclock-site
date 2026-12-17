@@ -2,6 +2,27 @@
  "updated": "2026-12-16",
  "posts": [
   {
+   "id": "2026-12-16-i94-passport-expiry",
+   "date": "2026-12-16",
+   "order": 4,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Back from India on H-1B? Your I-94 may end when your passport does",
+   "summary": "CBP can admit you only until your passport expires, even if your H-1B approval runs longer. Check your I-94 after landing; renew and re-enter, or file an extension before that date.",
+   "links": [
+    {
+     "label": "Check your I-94 (CBP)",
+     "url": "https://i94.cbp.dhs.gov/"
+    },
+    {
+     "label": "Columbia ISSO: Understanding your I-94",
+     "url": "https://isso.columbia.edu/content/understanding-your-i-94"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhCCkEThGGe/"
+  },
+  {
    "id": "2026-12-16-h1b-laid-off-60-day-options",
    "date": "2026-12-16",
    "order": 1,
