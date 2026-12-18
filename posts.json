@@ -2,9 +2,34 @@
  "updated": "2026-12-17",
  "posts": [
   {
+   "id": "2026-12-17-old-employer-h1b-stamp",
+   "date": "2026-12-17",
+   "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "image": "img/travel.jpg",
+   "title": "Changed jobs on H-1B? An unexpired stamp naming your old employer can still work",
+   "summary": "University guidance says a valid H-1B visa stamp from a previous employer can be used to re-enter with the new employer's I-797 approval notice; carry recent pay stubs. An expired stamp means a new interview (Hyderabad H/L wait about 6.5 months per State Dept data, Nov 24).",
+   "links": [
+    {
+     "label": "Yale OISS: international travel in employment-based status",
+     "url": "https://oiss.yale.edu/immigration/h-1b-temporary-worker/maintaining-legal-status/international-travel-in-employment-based-visa-status"
+    },
+    {
+     "label": "Temple ISSS: travel under H-1B portability",
+     "url": "https://global.temple.edu/isss/faculty-staff-and-researchers/helpful-information/traveling-outside-us/travel-under-h-1b-portability-provisions"
+    },
+    {
+     "label": "Business Standard: US visa wait times (Dec 2)",
+     "url": "https://www.business-standard.com/immigration/us-visa-wait-15-days-for-students-9-months-for-tourists-in-delhi-126120200555_1.html"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhEoJW-uivh/"
+  },
+  {
    "id": "2026-12-17-f2-fulltime-study",
    "date": "2026-12-17",
-   "order": 1,
+   "order": 2,
    "category": "tips",
    "tag": "Video",
    "title": "On F-2? Full-time study needs F-1 approved first",
@@ -25,7 +50,7 @@
   {
    "id": "2026-12-17-i131-edition",
    "date": "2026-12-17",
-   "order": 2,
+   "order": 3,
    "category": "visa",
    "tag": "Video",
    "title": "Form I-131: only the 04/22/26 edition is accepted from Dec 21",
