@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "posts": [
+  {
+   "id": "2026-12-18-h1b-bench-pay",
+   "date": "2026-12-18",
+   "order": 0,
+   "category": "tips",
+   "tag": "Video",
+   "image": "img/hiring.jpg",
+   "title": "Benched on H-1B? Your employer still owes your full LCA wage",
+   "summary": "Under Labor Department rules, if your employer puts you in nonproductive status (no project, waiting for a client), it must keep paying the wage on your LCA; it also can't make you pay back the H-1B training fee. This week an H-1B worker sued an Iowa staffing firm alleging a $70,000 manufactured debt (allegations only).",
+   "links": [
+    {
+     "label": "eCFR: 20 CFR 655.731 (wage rules for H-1B employers)",
+     "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.731"
+    },
+    {
+     "label": "KTVO / Iowa Capital Dispatch: lawsuit against Iowa staffing firm",
+     "url": "https://www.ktvo.com/news/local/lawsuit-iowa-company-exploited-and-intimidated-immigrant-workers/article_104c0891-04b3-5e07-b4ca-b650fe4be274.html"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhGANJGBevl/"
+  },
   {
    "id": "2026-12-17-old-employer-h1b-stamp",
    "date": "2026-12-17",
