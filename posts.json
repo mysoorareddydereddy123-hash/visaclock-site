@@ -2,9 +2,30 @@
  "updated": "2026-12-18",
  "posts": [
   {
-   "id": "2026-12-18-h1b-bench-pay",
+   "id": "2026-12-18-h4-marriage-certificate",
    "date": "2026-12-18",
    "order": 0,
+   "category": "visa",
+   "tag": "Video",
+   "image": "img/visa.jpg",
+   "title": "Married in India on H-1B? Register the marriage before the H-4 interview",
+   "summary": "The State Department lists Indian marriage certificates from the Registrar of Marriages (Hindu Marriage Act or Special Marriage Act) or, for Islamic marriages, the religious authority. A notarized marriage deed or agreement is not sufficient proof of marriage.",
+   "links": [
+    {
+     "label": "State Dept: Visa reciprocity and civil documents, India",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/India.html"
+    },
+    {
+     "label": "Nolo: marrying a citizen of India",
+     "url": "https://www.nolo.com/legal-encyclopedia/marrying-citizen-india-how-get-green-card-your-new-spouse.html"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhG2_lwusof/"
+  },
+  {
+   "id": "2026-12-18-h1b-bench-pay",
+   "date": "2026-12-18",
+   "order": 1,
    "category": "tips",
    "tag": "Video",
    "image": "img/hiring.jpg",
