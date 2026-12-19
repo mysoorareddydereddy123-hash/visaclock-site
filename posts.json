@@ -2,6 +2,31 @@
  "updated": "2026-12-19",
  "posts": [
   {
+   "id": "2026-12-19-h4-extension-i94",
+   "date": "2026-12-19",
+   "order": 2,
+   "category": "visa",
+   "tag": "Video",
+   "title": "H-1B extension approved? Your H-4 spouse's I-94 doesn't move with it",
+   "summary": "An H-1B approval covers the H-1B worker only. Each H-4 dependent keeps their own I-94 date and needs their own extension (Form I-539) filed before it, or a new I-94 by travel.",
+   "links": [
+    {
+     "label": "UMich: Form I-539 for dependents",
+     "url": "https://internationalcenter.umich.edu/fsis/i539"
+    },
+    {
+     "label": "JHU OIS: H-4 for family members",
+     "url": "https://ois.jhu.edu/Scholars_and_Employees/H1B/H4_for_Family_Members"
+    },
+    {
+     "label": "CBP I-94 website",
+     "url": "https://i94.cbp.dhs.gov/"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DhJb58vM64s/"
+  },
+  {
    "id": "2026-12-19-draft-registration-visa-holders",
    "date": "2026-12-19",
    "order": 1,
