@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "posts": [
+  {
+   "id": "2026-12-19-draft-registration-visa-holders",
+   "date": "2026-12-19",
+   "order": 1,
+   "category": "news",
+   "tag": "Video",
+   "title": "Automatic draft registration started: F-1 and H-1B holders in status are exempt, green card holders under 26 are not",
+   "summary": "From Dec 18, Selective Service registers most men aged 18 to 25 automatically. Nonimmigrants who keep lawful status don't have to register; green card holders under 26 must be registered, and the citizenship application asks about it. Registration is not a draft.",
+   "links": [
+    {
+     "label": "Selective Service: immigrants",
+     "url": "https://sss.gov/register/immigrants"
+    },
+    {
+     "label": "FOX 9: automatic registration",
+     "url": "https://www.fox9.com/news/automatic-selective-service-registration-men-18-25"
+    },
+    {
+     "label": "Spectrum News (Dec 18)",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/18/men-military-draft-register-automatically"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DhIk444hd2b/"
+  },
   {
    "id": "2026-12-18-expired-h1b-stamp-islands",
    "date": "2026-12-18",
