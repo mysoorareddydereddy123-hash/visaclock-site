@@ -2,6 +2,27 @@
  "updated": "2026-12-18",
  "posts": [
   {
+   "id": "2026-12-18-expired-h1b-stamp-islands",
+   "date": "2026-12-18",
+   "order": 2,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Expired H-1B stamp? Island trips don't qualify for automatic revalidation",
+   "summary": "Automatic visa revalidation lets you re-enter on an expired stamp after 30 days or less in Canada or Mexico. The nearby Caribbean islands count only for F-1 and J-1, not H-1B or H-4, and applying for a new visa abroad voids it.",
+   "links": [
+    {
+     "label": "22 CFR 41.112 (eCFR)",
+     "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-41/subpart-K/section-41.112"
+    },
+    {
+     "label": "State Dept: Automatic Revalidation",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhHMKl_o3JR/"
+  },
+  {
    "id": "2026-12-18-h4-marriage-certificate",
    "date": "2026-12-18",
    "order": 0,
