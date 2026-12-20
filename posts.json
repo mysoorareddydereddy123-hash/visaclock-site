@@ -2,6 +2,23 @@
  "updated": "2026-12-19",
  "posts": [
   {
+   "id": "2026-12-19-stem-opt-employer-audit",
+   "date": "2026-12-19",
+   "order": 3,
+   "category": "visa",
+   "tag": "Video",
+   "title": "ICE audited 16 STEM OPT employers near D.C.: check that your I-983 matches your real job",
+   "summary": "From Nov 12-17, HSI and partner agencies visited 16 STEM OPT employers in Northern Virginia, Maryland and D.C. and pulled nearly 700 Forms I-9. No rule changed; make sure your duties, worksite, pay and training match your Form I-983 and report changes to your DSO.",
+   "links": [
+    {
+     "label": "ICE news release (Dec 18, 2026)",
+     "url": "https://www.ice.gov/news/releases/hsi-interagency-partners-conduct-stem-opt-compliance-operation-national-capital"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DhJwMgMKu99/"
+  },
+  {
    "id": "2026-12-19-h4-extension-i94",
    "date": "2026-12-19",
    "order": 2,
