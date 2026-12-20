@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "posts": [
+  {
+   "id": "2026-12-20-rfe-deadline-30-days",
+   "date": "2026-12-20",
+   "order": 1,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Got an RFE? 84 days is no longer guaranteed",
+   "summary": "Since August 5, 2026, USCIS officers can set RFE deadlines shorter than the 84-day maximum, and attorneys report RFEs giving 30 days. If you travel this winter with a case pending, have someone check your US mail.",
+   "links": [
+    {
+     "label": "SHRM: USCIS shortens RFE response periods",
+     "url": "https://www.shrm.org/topics-tools/news/uscis-shortens-rfe-response-periods"
+    },
+    {
+     "label": "ILRC: USCIS policy changes (Dec 2026)",
+     "url": "https://www.ilrc.org/sites/default/files/2026-12/12-26%20USCIS%20policy%20changes%20-%20Final.pdf"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DhLJ0uqijSv/"
+  },
   {
    "id": "2026-12-19-stem-opt-employer-audit",
    "date": "2026-12-19",
@@ -744,32 +765,6 @@
    "instagram": "https://www.instagram.com/reel/DgtsrCkhxrR/"
   },
   {
-   "id": "2026-12-08-shutdown-friday",
-   "date": "2026-12-08",
-   "order": 4,
-   "category": "news",
-   "tag": "Video",
-   "title": "Shutdown possible after Friday: what keeps running for H-1B, OPT and green card cases",
-   "summary": "Federal funding runs out at 12 a.m. on Dec 12 unless Congress acts. USCIS is fee-funded and expected to keep processing; E-Verify went offline on day one of the Oct 2025 shutdown, and DOL's 2026 plan says labor certifications will continue. Employers with urgent LCAs may want to file this week.",
-   "links": [
-    {
-     "label": "CBS News: House unveils short-term funding bill (Dec 8)",
-     "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
-    },
-    {
-     "label": "Fragomen: planning for a possible shutdown after Dec 11",
-     "url": "https://www.fragomen.com/insights/united-states-planning-for-a-possible-federal-shutdown-after-december-11.html"
-    },
-    {
-     "label": "DOL lapse in appropriations plan (Jan 30, 2026)",
-     "url": "https://www.dol.gov/sites/dolgov/files/general/plans/dol-contingency-plan.pdf"
-    }
-   ],
-   "image": "img/visa.jpg",
-   "instagram": "https://www.instagram.com/reel/DgtcWDfCO8J/",
-   "expires": "2026-12-12"
-  },
-  {
    "id": "2026-12-08-mom-pickle-declare",
    "date": "2026-12-08",
    "order": 3,
@@ -1472,32 +1467,6 @@
    ],
    "image": "img/opt.jpg",
    "instagram": "https://www.instagram.com/reel/DgaO5aCvoUM/"
-  },
-  {
-   "id": "2026-11-30-shutdown-lca",
-   "date": "2026-11-30",
-   "order": 0,
-   "category": "tips",
-   "tag": "Video",
-   "title": "A shutdown after Dec 11 could stall new H-1B filings, even though USCIS stays open",
-   "summary": "Federal funding runs through Dec 11. In the 2025 shutdown, USCIS kept working but the Labor Department stopped certifying LCAs, which every new H-1B, transfer and extension needs. If your filing is coming, ask HR about filing the LCA now.",
-   "links": [
-    {
-     "label": "NerdWallet: Lame-duck Congress faces another shutdown deadline",
-     "url": "https://www.nerdwallet.com/finance/news/government-shutdown-news"
-    },
-    {
-     "label": "Morgan Lewis: Shutdown impact on immigration (2025)",
-     "url": "https://www.morganlewis.com/pubs/2025/10/impact-of-us-government-shutdown-on-immigration-and-consular-operations"
-    },
-    {
-     "label": "Fragomen: DOL resumed labor certification processing (2025)",
-     "url": "https://www.fragomen.com/insights/united-states-dol-resumes-processing-labor-certifications-and-lcas-despite-ongoing-federal-shutdown.html"
-    }
-   ],
-   "image": "img/visa.jpg",
-   "instagram": "https://www.instagram.com/reel/DgY2cqmBJHt/",
-   "expires": "2026-12-12"
   },
   {
    "id": "2026-11-30-i131-new-edition",
