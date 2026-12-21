@@ -2,6 +2,27 @@
   "updated": "2026-12-20",
   "posts": [
     {
+      "id": "2026-12-20-h1b-stamping-wait-by-city",
+      "date": "2026-12-20",
+      "order": 3,
+      "category": "travel",
+      "tag": "Video",
+      "title": "H-1B stamping in India: Hyderabad 7 months, Kolkata 1 month",
+      "summary": "The State Department's Dec 18 wait-time update shows next available H-1B/L interviews from 1 month (Kolkata) to 7 months (Hyderabad). Residents of India can apply at any US consulate in India; applying in a third country is now discouraged and fees there aren't refunded.",
+      "links": [
+        {
+          "label": "State Dept: Global visa wait times",
+          "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html"
+        },
+        {
+          "label": "State Dept: Apply in your country of residence",
+          "url": "https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html"
+        }
+      ],
+      "image": "img/travel.jpg",
+      "instagram": "https://www.instagram.com/reel/DhMVHywghd0/"
+    },
+    {
       "id": "2026-12-20-green-card-parents",
       "date": "2026-12-20",
       "order": 2,
