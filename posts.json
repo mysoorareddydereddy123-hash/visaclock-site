@@ -2,6 +2,27 @@
  "updated": "2026-12-21",
  "posts": [
   {
+   "id": "2026-12-21-h4-child-turns-21",
+   "date": "2026-12-21",
+   "order": 2,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Your child's H-4 ends on their 21st birthday, not on the I-94 date",
+   "summary": "A child holds H-4 only while under 21 and unmarried. A later I-94 date or a parent's green card in line doesn't extend it; switch to the child's own status, such as F-1, before the birthday.",
+   "links": [
+    {
+     "label": "Murthy Law Firm: H-4 son turning 21 with an I-94 to 2027",
+     "url": "https://www.murthy.com/2025/08/12/my-son-is-on-h-4-and-recently-was-granted-an-extension-valid-through-2027-he-turns-21-at-the-end-of-this-year-can-he-remain-in-h-4-status-through-the-expiration-date-listed-on-his-i-94/"
+    },
+    {
+     "label": "RN Law Group: aging out of H-4 and moving to F-1",
+     "url": "https://www.rnlawgroup.com/aging-out-of-h-4-or-l-2-visa-status-how-to-transition-to-an-f-1-student-visa/"
+    }
+   ],
+   "image": "img/campus.jpg",
+   "instagram": "https://www.instagram.com/reel/DhOlbogx1f3/"
+  },
+  {
    "id": "2026-12-21-opt-fee-stem-opt",
    "date": "2026-12-21",
    "order": 1,
