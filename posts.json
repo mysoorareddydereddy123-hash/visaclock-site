@@ -2,6 +2,27 @@
  "updated": "2026-12-21",
  "posts": [
   {
+   "id": "2026-12-21-h1b-child-tax-credit-refund-rule",
+   "date": "2026-12-21",
+   "order": 4,
+   "category": "news",
+   "tag": "Video",
+   "title": "Treasury final rule: H-1B and H-4 parents lose the refunded part of the child tax credit from 2026 returns",
+   "summary": "Treasury and the IRS finalized rules on Dec 21 limiting the refunded part of the child tax, earned income, education and adoption credits to US citizens, nationals and qualified aliens, starting with 2026 returns. H-1B is named as not qualifying; the part that lowers your tax and withholding refunds are unaffected, and a joint return with a citizen or green card spouse still qualifies.",
+   "links": [
+    {
+     "label": "Federal Register: final regulations (public inspection)",
+     "url": "https://public-inspection.federalregister.gov/2026-26208.pdf"
+    },
+    {
+     "label": "Current Federal Tax Developments: rule explained",
+     "url": "https://www.currentfederaltaxdevelopments.com/blog/2026/12/21/prwora-arrives-on-the-form-1040-final-regulations-deny-the-refunded-portion-of-four-individual-credits-to-nonqualified-aliens"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DhO-gfQqYch/"
+  },
+  {
    "id": "2026-12-21-no-dropbox-family-interviews",
    "date": "2026-12-21",
    "order": 3,
