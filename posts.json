@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "posts": [
+  {
+   "id": "2026-12-22-opt-bill-dual-intent",
+   "date": "2026-12-22",
+   "order": 1,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Senate bill would write OPT into law and give F-1 students dual intent",
+   "summary": "The Keep Innovators in America Act (Sens. Andy Kim and John Hickenlooper, Dec 16) would put OPT in the Immigration and Nationality Act and let F-1 students keep status with a green card petition pending or approved. It is only introduced; current OPT rules are unchanged.",
+   "links": [
+    {
+     "label": "Business Standard",
+     "url": "https://www.business-standard.com/immigration/green-card-for-foreign-students-us-bill-seeks-to-protect-opt-programme-126122200798_1.html"
+    },
+    {
+     "label": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/will-opt-become-law-andy-kim-keep-innovators-in-america-act-f1-students-dual-intent"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DhQUgYtBsEm/"
+  },
   {
    "id": "2026-12-21-h1b-child-tax-credit-refund-rule",
    "date": "2026-12-21",
