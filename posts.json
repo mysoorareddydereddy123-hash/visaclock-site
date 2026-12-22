@@ -2,6 +2,27 @@
  "updated": "2026-12-21",
  "posts": [
   {
+   "id": "2026-12-21-no-dropbox-family-interviews",
+   "date": "2026-12-21",
+   "order": 3,
+   "category": "travel",
+   "tag": "Video",
+   "title": "No dropbox for H-1B, H-4 or F-1 renewals: every family member interviews in person, kids too",
+   "summary": "Since Sept 2, 2025 the State Department has ended most interview waivers. H-1B, H-4, F-1 and F-2 renewals need an in-person interview, including children under 14, so book every family member's interview before booking flights.",
+   "links": [
+    {
+     "label": "State Dept: Interview waiver update",
+     "url": "https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html"
+    },
+    {
+     "label": "Fragomen: waivers eliminated for most",
+     "url": "https://www.fragomen.com/insights/united-states-starting-september-2-state-department-eliminates-nonimmigrant-visa-interview-waivers-for-most.html"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhO6KR_AMWe/"
+  },
+  {
    "id": "2026-12-21-h4-child-turns-21",
    "date": "2026-12-21",
    "order": 2,
