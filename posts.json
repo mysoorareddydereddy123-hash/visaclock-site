@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "posts": [
+    {
+      "id": "2026-12-23-form-i131-new-edition",
+      "date": "2026-12-23",
+      "order": 1,
+      "category": "visa",
+      "tag": "Video",
+      "title": "USCIS now rejects old versions of Form I-131 (advance parole, re-entry permits)",
+      "summary": "Since Dec 21, 2026, USCIS accepts only the 04/22/26 edition of Form I-131; older editions are rejected and must be refiled. Filing addresses also changed on Dec 1, with old addresses accepted only if postmarked by Jan 4, 2027.",
+      "links": [
+        {
+          "label": "VisaPro: new Form I-131 edition required Dec 21",
+          "url": "https://www.visapro.com/2026/new-form-i131-edition/"
+        },
+        {
+          "label": "Rozas Law: USCIS filing address change (Dec 1, 2026)",
+          "url": "https://www.rozaslaw.com/blog/uscis-i-485-filing-address-december-2026"
+        }
+      ],
+      "image": "img/visa.jpg",
+      "instagram": "https://www.instagram.com/reel/DhS4Ux4NTl7/",
+      "expires": "2027-01-04"
+    },
     {
       "id": "2026-12-22-india-visa-reschedule-limit",
       "date": "2026-12-22",
