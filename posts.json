@@ -2,6 +2,27 @@
   "updated": "2026-12-22",
   "posts": [
     {
+      "id": "2026-12-22-india-visa-reschedule-limit",
+      "date": "2026-12-22",
+      "order": 3,
+      "category": "travel",
+      "tag": "Video",
+      "title": "Stamping in India? You get one free visa appointment reschedule",
+      "summary": "Since Jan 1, 2025, US visa applicants in India get one free reschedule. A second reschedule or a missed appointment means paying the visa fee again and booking a new appointment.",
+      "links": [
+        {
+          "label": "Changes to US Mission India's nonimmigrant visa processing (National Law Review)",
+          "url": "https://natlawreview.com/article/changes-us-mission-indias-nonimmigrant-visa-processing"
+        },
+        {
+          "label": "New US visa rescheduling rules for India (Business Standard)",
+          "url": "https://business-standard.com/finance/personal-finance/us-visa-wait-time-to-get-shorter-for-indians-with-new-rescheduling-rules-124121900253_1.html"
+        }
+      ],
+      "image": "img/travel.jpg",
+      "instagram": "https://www.instagram.com/reel/DhRfCdwv08g/"
+    },
+    {
       "id": "2026-12-22-visa-bulletin-jan-2027",
       "date": "2026-12-22",
       "order": 2,
