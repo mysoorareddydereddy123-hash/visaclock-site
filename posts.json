@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "posts": [
+  {
+   "id": "2026-12-24-opt-ead-delay",
+   "date": "2026-12-24",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "OPT work permits now take about 6.5 months: what you can still do",
+   "summary": "The USCIS website now shows about 6.5 months for OPT, the BBC reports. Your OPT can't end more than 14 months after your program ends, so delays eat into your work time. You can add premium processing to a pending application ($1,780; USCIS acts within 30 business days, though that can be an RFE).",
+   "links": [
+    {
+     "label": "BBC via Yahoo News: International graduates face work permit delays (Dec 23, 2026)",
+     "url": "https://www.yahoo.com/news/us/articles/international-graduates-us-face-uncertain-210627210.html"
+    },
+    {
+     "label": "Arizona State ISSC: Post-completion OPT rules",
+     "url": "https://issc.asu.edu/students/employment/post-opt"
+    },
+    {
+     "label": "UMD ISSS: Premium processing for OPT/STEM OPT",
+     "url": "https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/employment-taxes/employment-f-1-international-students/premium-processing-optstem"
+    },
+    {
+     "label": "MIT ISchO: Premium processing fee increase (Mar 1, 2026)",
+     "url": "https://ischo.mit.edu/news/uscis-announces-premium-processing-fee-increase-effective-march-1-2026"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/DhVdxB3O3nT/"
+  },
   {
    "id": "2026-12-23-h1b-100k-travel",
    "date": "2026-12-23",
