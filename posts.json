@@ -2,6 +2,27 @@
  "updated": "2026-12-23",
  "posts": [
   {
+   "id": "2026-12-23-h1b-100k-travel",
+   "date": "2026-12-23",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "Flying home on H-1B? The $100,000 payment isn't for current visa holders",
+   "summary": "The $100,000 proclamation payment covered certain new H-1B petitions, not people who already hold a valid H-1B visa, and courts have blocked it, so USCIS isn't collecting it. The real risk on a winter trip is an expired visa stamp: check yours before you fly.",
+   "links": [
+    {
+     "label": "Fragomen: $100,000 H-1B fee extended, but vacated by court order",
+     "url": "https://www.fragomen.com/insights/united-states-president-trump-extends-dollar100000-h-1b-fee-but-policy-currently-vacated-by-court-order.html"
+    },
+    {
+     "label": "Samper Law: second court blocks the $100,000 fee and its extension",
+     "url": "https://www.samperlaw.com/insights/immigration-updates/h1b-100000-fee-second-court-blocks-extension"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhUEMl6sTYu/"
+  },
+  {
    "id": "2026-12-23-opt-h4-marriage",
    "date": "2026-12-23",
    "order": 2,
