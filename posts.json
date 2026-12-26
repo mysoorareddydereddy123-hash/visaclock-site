@@ -2,6 +2,27 @@
  "updated": "2026-12-26",
  "posts": [
   {
+   "id": "2026-12-26-h1b-perm-18-months",
+   "date": "2026-12-26",
+   "order": 2,
+   "category": "tips",
+   "tag": "Video",
+   "title": "H-1B since 2022? Your green card process should start 18 months before year 6 ends",
+   "summary": "To get 1-year H-1B extensions past the 6-year max, PERM must be filed at least 365 days before the extension starts. With prevailing wage requests taking about 4 months and recruitment about 2, start roughly 18 months before your 6 years end.",
+   "links": [
+    {
+     "label": "DOL FLAG processing times",
+     "url": "https://flag.dol.gov/processingtimes"
+    },
+    {
+     "label": "DHS AC21 final rule (81 FR 82398)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2016-11-18/html/2016-27540.htm"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DhbfXQlMhsw/"
+  },
+  {
    "id": "2026-12-26-airport-no-lawyer",
    "date": "2026-12-26",
    "order": 1,
