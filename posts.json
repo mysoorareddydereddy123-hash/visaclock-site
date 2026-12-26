@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "posts": [
+  {
+   "id": "2026-12-26-airport-no-lawyer",
+   "date": "2026-12-26",
+   "order": 1,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Held at a US airport on a visa? A lawyer is not your right during inspection",
+   "summary": "Under 8 CFR 292.5(b), travelers applying for admission have no right to a lawyer in primary or secondary inspection unless taken into custody in a criminal matter. Before you fly back, give family an immigration lawyer's number and your flight details.",
+   "links": [
+    {
+     "label": "8 CFR 292.5 (eCFR)",
+     "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-292/section-292.5"
+    },
+    {
+     "label": "ACLU: rights at airports",
+     "url": "https://aclu.org/know-your-rights/what-do-when-encountering-law-enforcement-airports-and-other-ports-entry-us/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhbG7DbhlyD/"
+  },
   {
    "id": "2026-12-24-opt-ead-delay",
    "date": "2026-12-24",
