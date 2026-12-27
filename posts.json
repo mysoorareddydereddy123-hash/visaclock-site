@@ -2,6 +2,27 @@
  "updated": "2026-12-26",
  "posts": [
   {
+   "id": "2026-12-26-stem-opt-pending-travel",
+   "date": "2026-12-26",
+   "order": 3,
+   "category": "tips",
+   "tag": "Video",
+   "title": "OPT card expired and STEM OPT pending? You can fly back, but only with the original receipt notice",
+   "summary": "With a timely STEM OPT filing, you can travel and re-enter during the 180-day extension using your expired OPT card plus the original USCIS receipt notice; an email, screenshot or case-status printout is not enough. Also carry a recent I-20 travel signature, a valid F-1 visa and job proof, and check biometrics and RFE risks with your DSO first.",
+   "links": [
+    {
+     "label": "Harvard International Office: Travel on OPT and STEM OPT",
+     "url": "https://www.hio.harvard.edu/node/45"
+    },
+    {
+     "label": "NC State OIS: Travel on STEM OPT",
+     "url": "https://internationalservices.ncsu.edu/student-employment/stem-opt-extension/travel-on-stem-opt/"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/Dhbz5jjh-Dc/"
+  },
+  {
    "id": "2026-12-26-h1b-perm-18-months",
    "date": "2026-12-26",
    "order": 2,
