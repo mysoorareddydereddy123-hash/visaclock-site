@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "posts": [
+  {
+   "id": "2026-12-27-advance-parole-departure",
+   "date": "2026-12-27",
+   "order": 1,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Advance parole travel now counts as a departure for the 3- and 10-year bars",
+   "summary": "USCIS Policy Alert PA-2026-21 (Dec 18, 2026) applies the BIA's Matter of Delcarmen-Lara: if you ever stayed 180+ days past your I-94, travelling on advance parole while your green card is pending can now trigger a 3- or 10-year bar. Talk to an attorney before you book.",
+   "links": [
+    {
+     "label": "Murthy Law Firm: USCIS policy alert (Dec 18, 2026)",
+     "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-issues-policy-manual-guidance-on-unlawful-presence-inadmissibility/"
+    },
+    {
+     "label": "CLINIC: Advance parole no longer a safe harbor",
+     "url": "https://www.cliniclegal.org/resources/family-based-immigration-law/adjustment-status/advance-parole-no-longer-safe-harbor"
+    }
+   ],
+   "image": "img/visa.jpg",
+   "instagram": "https://www.instagram.com/reel/DheWO6PIEC5/"
+  },
   {
    "id": "2026-12-26-stem-opt-pending-travel",
    "date": "2026-12-26",
@@ -3602,24 +3623,6 @@
    ],
    "image": "img/campus.jpg",
    "instagram": "https://www.instagram.com/p/Df9yeSAIP_2/"
-  },
-  {
-   "id": "2026-11-19-sierra-new-grad",
-   "date": "2026-11-19",
-   "order": 3,
-   "category": "hiring",
-   "tag": "New grad",
-   "title": "Sierra is hiring new grad software engineers (2027) in San Francisco and New York",
-   "summary": "Software Engineer, Agent (New Grad 2027): on-site in San Francisco or New York, posted pay $160K–$190K plus equity, no deadline listed. The posting does not mention visa sponsorship, so ask the recruiter early.",
-   "links": [
-    {
-     "label": "Apply on Sierra careers",
-     "url": "https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00"
-    }
-   ],
-   "image": "img/hiring.jpg",
-   "instagram": "https://www.instagram.com/p/Df8LJwkHdeZ/",
-   "expires": "2026-12-19"
   },
   {
    "id": "2026-11-19-microsoft-ai-buyouts",
