@@ -2,9 +2,30 @@
  "updated": "2026-12-29",
  "posts": [
   {
-   "id": "2026-12-29-fast-ds-dec-31",
+   "id": "2026-12-29-medicines-90-days",
    "date": "2026-12-29",
    "order": 1,
+   "category": "travel",
+   "tag": "Video",
+   "title": "Flying back from India with a year of medicines? CBP's rule of thumb is about 90 days",
+   "summary": "Declare all medicines, keep them in their original boxes with the prescription, and bring personal-use amounts: CBP's rule of thumb is no more than a 90-day supply, even with a prescription. Staying longer? FDA may allow more to be sent with a doctor's letter and prescription.",
+   "links": [
+    {
+     "label": "CBP: travel tips (medications)",
+     "url": "https://www.cbp.gov/newsroom/national-media-release/travel-tips-ensure-smooth-cbp-processing-experience"
+    },
+    {
+     "label": "FDA: personal importation",
+     "url": "https://www.fda.gov/industry/import-basics/personal-importation"
+    }
+   ],
+   "image": "img/travel.jpg",
+   "instagram": "https://www.instagram.com/reel/DhjQARhCXAd/"
+  },
+  {
+   "id": "2026-12-29-fast-ds-dec-31",
+   "date": "2026-12-29",
+   "order": 2,
    "category": "news",
    "tag": "Video",
    "title": "Moved back to India with US accounts? FAST-DS closes Dec 31",
@@ -26,7 +47,7 @@
   {
    "id": "2026-12-29-expired-visa-stamp-still-legal",
    "date": "2026-12-29",
-   "order": 2,
+   "order": 3,
    "category": "travel",
    "tag": "Video",
    "title": "Visa stamp expired? You're still legal, until you fly out",
