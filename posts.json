@@ -2,6 +2,27 @@
  "updated": "2026-12-28",
  "posts": [
   {
+   "id": "2026-12-28-second-masters-no-new-opt",
+   "date": "2026-12-28",
+   "order": 1,
+   "category": "tips",
+   "tag": "Video",
+   "title": "A second master's gives no new OPT",
+   "summary": "OPT is 12 months per degree level, for life. A second master's (new school or new field) adds no OPT; only a higher level, such as a PhD, starts a new 12 months.",
+   "links": [
+    {
+     "label": "MIT ISO: OPT and multiple degrees",
+     "url": "https://iso.mit.edu/common_questions/am-i-allowed-to-pursue-f-1-opt-during-or-after-multiple-degrees-i-pursue-in-the-u-s/"
+    },
+    {
+     "label": "UAF ISSS: OPT FAQ",
+     "url": "https://www.uaf.edu/isss/current-intl-student/oip-faqs/"
+    }
+   ],
+   "image": "img/opt.jpg",
+   "instagram": "https://www.instagram.com/reel/Dhg_88QBkOM/"
+  },
+  {
    "id": "2026-12-28-opt-clock-abroad",
    "date": "2026-12-28",
    "order": 1,
