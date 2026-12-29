@@ -2,9 +2,31 @@
  "updated": "2026-12-29",
  "posts": [
   {
-   "id": "2026-12-29-expired-visa-stamp-still-legal",
+   "id": "2026-12-29-fast-ds-dec-31",
    "date": "2026-12-29",
    "order": 1,
+   "category": "news",
+   "tag": "Video",
+   "title": "Moved back to India with US accounts? FAST-DS closes Dec 31",
+   "summary": "India's one-time FAST-DS window lets former residents declare foreign assets left out of their Indian returns: a flat Rs 1 lakh fee if already taxed (up to Rs 5 crore) or 60% if never taxed (up to Rs 1 crore). Form 1 is due by 31 Dec 2026.",
+   "links": [
+    {
+     "label": "Income Tax Dept: FAST-DS FAQs",
+     "url": "https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf"
+    },
+    {
+     "label": "Business Today: four days left under FAST-DS",
+     "url": "https://www.businesstoday.in/personal-finance/story/forgot-to-disclose-foreign-assets-four-days-left-to-correct-past-tax-mistakes-under-fast-ds-575764-2026-12-27"
+    }
+   ],
+   "image": "img/city.jpg",
+   "instagram": "https://www.instagram.com/reel/Dhi8dl4sK7R/",
+   "expires": "2026-12-31"
+  },
+  {
+   "id": "2026-12-29-expired-visa-stamp-still-legal",
+   "date": "2026-12-29",
+   "order": 2,
    "category": "travel",
    "tag": "Video",
    "title": "Visa stamp expired? You're still legal, until you fly out",
