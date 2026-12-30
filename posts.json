@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "posts": [
+  {
+   "id": "2026-12-30-fast-ds-extended-jan-31",
+   "date": "2026-12-30",
+   "order": 1,
+   "category": "news",
+   "tag": "Video",
+   "title": "India extends FAST-DS foreign-asset disclosure deadline to 31 January 2027",
+   "summary": "The Income Tax Department says Form 1 under FAST-DS 2026 can now be filed until 31 Jan 2027 (was 31 Dec 2026); a formal notification will follow. The cost is unchanged: Rs 1 lakh for taxed-but-unreported assets, 60% for untaxed income. Not for people who were non-residents of India all along.",
+   "links": [
+    {
+     "label": "The Tribune (ANI): deadline extended to 31 Jan",
+     "url": "https://www.tribuneindia.com/news/fast-ds-2026/govt-extends-deadline-for-foreign-asset-disclosures-under-fast-ds-2026-to-january-31"
+    },
+    {
+     "label": "Business Today: FAST-DS deadline till 31 Jan",
+     "url": "https://www.businesstoday.in/personal-finance/news/story/missed-declaring-foreign-assets-in-your-itr-centre-extends-fast-ds-deadline-till-jan-31-576503-2026-12-30"
+    },
+    {
+     "label": "CBDT FAST-DS FAQs",
+     "url": "https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhlEJenqxzn/",
+   "expires": "2027-01-31"
+  },
   {
    "id": "2026-12-29-medicines-90-days",
    "date": "2026-12-29",
