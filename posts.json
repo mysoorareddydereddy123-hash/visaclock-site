@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "posts": [
+  {
+   "id": "2026-12-31-wage-levels-h1b-lottery",
+   "date": "2026-12-31",
+   "order": 1,
+   "category": "visa",
+   "tag": "Video",
+   "title": "Same salary, fewer H-1B lottery entries: wage levels rise Feb 9, before the March lottery",
+   "summary": "A Labor Department final rule raises every H-1B wage level from Feb 9, 2027 (Level II moves from the 34th to the 52nd percentile). The weighted lottery gives Level I one entry and Level II two, so an unchanged offer can lose an entry. Ask HR which level your March registration will use.",
+   "links": [
+    {
+     "label": "CILaw Group: DOL final rule summary (Dec 11, 2026)",
+     "url": "https://cilawgroup.com/news/2026/12/11/dol-final-rule-major-increases-to-h-1b-and-perm-prevailing-wage-levels-effective-february-2027-key-updates-for-employers-workers/"
+    },
+    {
+     "label": "Seyfarth: how the weighted H-1B lottery works",
+     "url": "https://www.seyfarth.com/news-insights/higher-wage-levels-better-odds-understanding-the-new-h1b-lottery-rule.html"
+    }
+   ],
+   "image": "img/hiring.jpg",
+   "instagram": "https://www.instagram.com/reel/DhoWSbdhB1H/"
+  },
   {
    "id": "2026-12-30-fast-ds-extended-jan-31",
    "date": "2026-12-30",
